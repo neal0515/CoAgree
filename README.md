@@ -25,7 +25,7 @@
 <p>
   <a href="https://github.com/neal0515/CoAgree/releases"><img src="images/download.svg" height="52" alt="Download for Windows" /></a>
   <br />
-  <sub>During the Closed Beta, downloads are only open to invited people. Testers get the ZIP directly.</sub>
+  <sub>The download opens when the Public Beta is published.</sub>
 </p>
 
 <p>
@@ -55,12 +55,12 @@ Prefer reading? The [user guide](docs/CoAgree-User-Guide-EN.pdf) walks you throu
 
 ## Get started
 
-1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases)** and extract the ZIP. During the Closed Beta, downloads are only open to invited people. Testers get the ZIP directly.
+1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases)** and extract the ZIP. The download opens when the Public Beta is published.
 2. **Run `CoAgree-Setup.exe`** and follow the steps.
 3. **Open CoAgree and connect your AI.** The app checks for Claude Code and Codex. If one is missing, select **Install**, then **Sign in** on its official page.
 4. **Start your first task**, as shown in the [video](https://youtu.be/vHyoDLWhTA4).
 
-The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page or got it directly from Neal Wang. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases).
+The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases).
 
 ### What's in the ZIP
 
@@ -106,7 +106,7 @@ No need to memorize the manual. Just ask.
 
 | Platform | Status |
 |---|---|
-| Windows 11 (64-bit) | Closed Beta |
+| Windows 11 (64-bit) | Public Beta |
 | macOS | In development. No release date yet |
 
 **Working now**
@@ -116,14 +116,14 @@ No need to memorize the manual. Just ask.
 - Several conversations at a time, queued when the limit is reached
 - Usage display, limits for tokens and AI calls, and optional automatic resume after a reset
 - Offline access to history, results, settings, and simulation. If the connection drops, work is saved and can continue later
-- Update checks in the app. The update method for the public release is still being verified
+- Update checks in the app. New versions are published on this page
 - Light and dark themes
 - An interface in [six languages](#supported-languages)
 
 **Known limits**
 
 - The installer isn't signed.
-- No updates are published during the Closed Beta. New versions go to testers directly.
+- Updating inside the app hasn't been tested with a public release yet. If it doesn't work, download the new version here and install it over the old one.
 - Installation hasn't been tested on a clean Windows 11 PC yet, or on ARM-based PCs.
 - Choosing a way to work automatically only understands Chinese and English.
 
@@ -133,7 +133,7 @@ I build CoAgree on my own, one careful step at a time. This is where it stands a
 
 | | Status |
 |---|---|
-| **CoAgree for Windows**, with Claude Code and Codex | Available in the Closed Beta |
+| **CoAgree for Windows**, with Claude Code and Codex | Available as a Public Beta |
 | **CoAgree for macOS** | In development |
 | **Gemini CLI** as a third AI provider | Planned for the next feature version |
 | **More AI providers and ways to work together** | Planned, added step by step |
@@ -195,9 +195,7 @@ Remove it in Windows Settings › Apps. Your conversations and files are kept. T
 
 ## Report a problem
 
-**Closed Beta testers:** reply to the person who sent you CoAgree. You don't need a GitHub account.
-
-If you have access to this page, you can also [open an issue](https://github.com/neal0515/CoAgree/issues/new/choose) to report a bug, suggest a feature, or tell us what was confusing. A few sentences are enough.
+[Open an issue](https://github.com/neal0515/CoAgree/issues/new/choose) to report a bug, suggest a feature, or tell us what was confusing. A few sentences are enough. You need a free GitHub account.
 
 **Issues are public.** Don't post API keys, tokens, private conversations, personal files, or screenshots that show them. Report [security problems](SECURITY.md) privately.
 
@@ -205,7 +203,7 @@ If you have access to this page, you can also [open an issue](https://github.com
 
 CoAgree is free to use and independently developed. Its source code is proprietary and is not publicly available.
 
-The [CoAgree Software License](LICENSE) lets you use it for personal, educational, and work purposes. Please don't resell, repackage, or modify it. During the Closed Beta, don't forward the files either. Giving `COAGREE_GUIDE.md` to your own AI assistant is fine.
+The [CoAgree Software License](LICENSE) lets you use it for personal, educational, and work purposes. Please don't resell, repackage, or modify it. To share CoAgree, send the link to this page instead of uploading the files somewhere else. Giving `COAGREE_GUIDE.md` to your own AI assistant is fine.
 
 This repository contains the product page and downloads. It doesn't contain the source code. Third-party components keep their own licenses, which are included in the installation folder.
 

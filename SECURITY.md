@@ -4,8 +4,6 @@
 
 Please don't open a public issue. Go to the [Security tab](https://github.com/neal0515/CoAgree/security) and select **Report a vulnerability**. Only you and Neal Wang can see the report.
 
-During the Closed Beta, you can also tell the person who sent you CoAgree, privately.
-
 Include:
 
 - your CoAgree version, shown in Settings › Updates and about

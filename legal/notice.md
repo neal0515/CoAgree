@@ -1,6 +1,6 @@
 # Good to know
 
-> Windows Beta. Version 2026-12-25, in effect from December 25, 2026. Developer: Neal Wang (individual developer).
+> Windows Beta. Version 2026-12-26, in effect from December 26, 2026. Developer: Neal Wang (individual developer).
 
 ## What CoAgree is
 
@@ -55,14 +55,14 @@ Discussion, cross-review, and repeated fixes between AIs help reduce oversights,
 ## Limits of this Beta
 
 - It's made for 64-bit (x64) Windows 11 and has only been verified on a development computer. A fresh installation of Windows 11, Windows 10, and ARM computers haven't been verified.
-- The installer isn't digitally signed yet, so Windows may show a security warning. First make sure Neal Wang gave you the file directly. If you aren't sure, don't install it.
-- During the Closed Beta, the developer gives you new versions. After the public release, new versions will come through whichever update method is actually provided.
+- The installer isn't digitally signed yet, so Windows may show a security warning. First make sure you downloaded the file from the official CoAgree page on GitHub (github.com/neal0515/CoAgree). If you aren't sure, don't install it.
+- New versions are published on the official CoAgree page on GitHub. The app can check for them. You can also download a new version yourself and install it over the old one.
 - Simplified Chinese, Japanese, Korean, and Spanish haven't been reviewed by native speakers.
 - Features and screens may change. Some features may stop working for a while after the official AI programs update.
 
 ## Reporting problems and vulnerabilities
 
-During the Closed Beta, reply to the person who gave you this version. You don't need a GitHub account. Report security vulnerabilities privately in the same way. Don't make them public.
+Open an issue on the official CoAgree page on GitHub. You need a free GitHub account, and issues are public. Report security vulnerabilities privately instead: open the Security tab on that page and select “Report a vulnerability”. Don't make them public.
 
 - Include the version shown in Settings › Updates and about.
 - Describe the steps to reproduce it: what you did, what you expected, and what happened.

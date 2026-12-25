@@ -1,6 +1,6 @@
 # Terms of use
 
-> Windows Beta. Terms version 2026-12-25, effective December 25, 2026. Developer: Neal Wang (individual developer).
+> Windows Beta. Terms version 2026-12-26, effective December 26, 2026. Developer: Neal Wang (individual developer).
 
 ## 1. Software license
 
@@ -42,4 +42,4 @@ You can remove CoAgree at any time in Windows Settings › Apps. Your conversati
 
 ## 9. Contact
 
-If you have questions about these terms, reply to the person who gave you this version, or contact Neal Wang directly.
+If you have questions about these terms, open an issue on the official CoAgree page on GitHub (github.com/neal0515/CoAgree). Issues are public, so don't include private information.

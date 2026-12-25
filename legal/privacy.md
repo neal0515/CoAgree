@@ -1,6 +1,6 @@
 # Privacy
 
-> Windows Beta. Version 2026-12-25, in effect from December 25, 2026. Developer: Neal Wang (individual developer).
+> Windows Beta. Version 2026-12-26, in effect from December 26, 2026. Developer: Neal Wang (individual developer).
 
 **CoAgree has no servers, accounts, telemetry, or usage analytics of its own, and doesn't automatically upload diagnostic data or error reports to the developer.** Conversations are saved on your computer, but real AI runs in the provider's cloud, so data is sent when a task runs, as described below.
 
@@ -44,7 +44,7 @@ Simulation mode only produces sample content on your computer. It doesn't send y
 
 At startup and every 6 hours, CoAgree asks the official CoAgree page on GitHub whether there is a new version. GitHub receives your IP address, but not your requests, files, conversations, or an ID that identifies you. You can turn off automatic checks in Settings › Updates and about.
 
-CoAgree doesn't download or install a new version by itself. During the Closed Beta, the developer gives you new versions. After the public release, new versions will come through whichever update method is actually provided.
+CoAgree doesn't download or install a new version by itself. New versions are published on the official CoAgree page on GitHub, and you decide whether to update.
 
 ## When you contact us
 

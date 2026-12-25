@@ -2,8 +2,8 @@
 
 **Let AI discuss, divide the work, and review the results.**
 
-- Applies to: CoAgree 0.2.0-beta.1, Windows Closed Beta
-- Last updated: December 25, 2026
+- Applies to: CoAgree 0.2.0-beta.1, Windows Public Beta
+- Last updated: December 26, 2026
 - Made for: anyone who wants to read it, or upload it to an AI assistant and ask questions
 
 This single file covers everything you need to use CoAgree. It has no pictures and needs no other document.
@@ -103,7 +103,7 @@ CoAgree doesn't contain an AI of its own. It runs the official Claude Code and C
 
 ### Download
 
-During the Closed Beta, testers get CoAgree directly from Neal Wang. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.1.zip` with five files:
+Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.1.zip` with five files:
 
 | File | What it is |
 |---|---|
@@ -113,7 +113,7 @@ During the Closed Beta, testers get CoAgree directly from Neal Wang. It's a ZIP 
 | `CoAgree-User-Guide-ZH-TW.pdf` | The same guide in Traditional Chinese |
 | `COAGREE_GUIDE.md` | This guide, made for AI assistants |
 
-Please don't forward these files or post them online during the Closed Beta. Giving this guide to your own AI assistant is fine.
+To share CoAgree, send the link to the official page instead of uploading the files somewhere else. Giving this guide to your own AI assistant is fine.
 
 ### Install
 
@@ -129,9 +129,9 @@ Please don't forward these files or post them online during the Closed Beta. Giv
 
 This beta isn't digitally signed, so you may see "Windows protected your PC".
 
-1. First make sure that you got the file directly from Neal Wang or from the official CoAgree page on GitHub.
+1. First make sure that you downloaded the file from the official CoAgree page on GitHub.
 2. If you're sure, select **More info**, then **Run anyway**.
-3. If you aren't sure, don't install it. Ask the person who sent it.
+3. If you aren't sure, don't install it. Download it again from the official page.
 
 You never need to turn off Microsoft Defender or other antivirus software. To compare the file with the original, open PowerShell in the folder with the installer and run this command. Then compare the result with the SHA-256 value published for that version.
 
@@ -179,11 +179,11 @@ CoAgree checks for a new version at startup and every 6 hours. It asks the offic
 2. Select **Settings**. It opens **Updates and about** and shows what's new.
 3. Select **Update and restart**. CoAgree downloads the update, checks that the file is complete and unchanged, installs it, and opens again.
 
-These steps apply once the official page has published a version. The update method for the public release is still being verified, so it may change.
+Updating inside the app hasn't been tested with a public release yet. If it doesn't work, download the new version from the official page, close CoAgree, and run the new installer over the old version.
 
 Your conversations and settings are kept. If a conversation is running, CoAgree asks first, then pauses and saves it. You can continue it after the restart.
 
-During the Closed Beta, the official page isn't public yet. **Check for updates** then says **No updates have been published yet**. That's expected. The developer gives you new versions directly: close CoAgree and run the new installer over the old version.
+If **Check for updates** says **No updates have been published yet**, the official page has no published version that the app can read. Your current version keeps working.
 
 To stop the automatic checks, turn off **Check for updates automatically** in Settings › Updates and about.
 
@@ -1030,7 +1030,7 @@ If you see **Your token limit was reached**, **AI call limit reached**, **Workin
 ### Update failed
 
 - **You see:** **No updates have been published yet**, or **Could not get the update. Your current version is unaffected**.
-- **Possible causes:** the official page isn't public during the Closed Beta, GitHub can't be reached, or the downloaded file was incomplete or changed. CoAgree doesn't install such a file.
+- **Possible causes:** the official page has no published version, GitHub can't be reached, or the downloaded file was incomplete or changed. CoAgree doesn't install such a file.
 - **Check:** look at your version in Settings › Updates and about, and check your internet connection.
 - **Fix:** select **Check for updates** and try again. You can also get the new installer, close CoAgree, and install it over the old version. You don't need to uninstall first. Your data is kept.
 
@@ -1049,7 +1049,7 @@ If you see **Your token limit was reached**, **AI call limit reached**, **Workin
 
 ### Get help
 
-During the Closed Beta, reply to the person who gave you CoAgree. You don't need a GitHub account. Write what you did, what happened, and which version you use. Cover private details in screenshots. If the message shows a **Diagnostic ID**, include it.
+Open an issue at `github.com/neal0515/CoAgree/issues`. You need a free GitHub account, and issues are public. Write what you did, what happened, and which version you use. Cover private details in screenshots. If the message shows a **Diagnostic ID**, include it.
 
 ---
 
@@ -1102,7 +1102,7 @@ An AI assistant doesn't need them to explain CoAgree.
 
 ### Report a security problem
 
-Report it privately. During the Closed Beta, tell the person who gave you CoAgree. Don't post it in public. Include your version, the steps, and what someone could do with it.
+Report it privately. On `github.com/neal0515/CoAgree/security`, select **Report a vulnerability**. Don't post it in public. Include your version, the steps, and what someone could do with it.
 
 ### Delete your data
 
@@ -1128,7 +1128,7 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 ### Known limits
 
 - The installer isn't digitally signed, so Windows may show a warning.
-- No updates are published during the Closed Beta. New versions are given to testers directly.
+- Updating inside the app hasn't been tested with a public release yet.
 - Claude Code has no command sandbox on native Windows.
 - Restore isn't a backup. Some changes can't be restored, and restoring may also undo your own changes.
 - Neither Claude Code nor Codex can pause in the middle of a reply. **Pause** waits for the current step.
@@ -1151,7 +1151,7 @@ These aren't in the app. Plans can change, and there are no dates.
 
 | Item | Status |
 |---|---|
-| CoAgree for Windows | Closed Beta. This is the only platform available now. |
+| CoAgree for Windows | Public Beta. This is the only platform available now. |
 | CoAgree for macOS | In development |
 | Gemini CLI as another AI provider | Planned. It can't be selected in this version. |
 | More AI providers | Planned |

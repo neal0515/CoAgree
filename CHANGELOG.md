@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.2.0-beta.1 (December 25, 2026)
+## 0.2.0-beta.1 (December 26, 2026)
 
-The first Closed Beta, for Windows 11.
+The first Public Beta, for Windows 11.
 
 **What you can do**
 
@@ -20,5 +20,5 @@ The first Closed Beta, for Windows 11.
 **Known issues**
 
 - The installer isn't digitally signed, so Windows may show a warning.
-- No updates are published during the Closed Beta. New versions go to testers directly.
+- Updating inside the app hasn't been tested with a public release yet.
 - Installation hasn't been tested on a clean Windows 11 PC yet.
