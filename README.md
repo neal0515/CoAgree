@@ -15,17 +15,17 @@
 
 <p>
   <a href="#what-you-need"><img src="images/badge-windows.svg" height="20" alt="Windows 11, 64-bit" /></a>
-  <a href="https://github.com/neal0515/CoAgree/releases"><img src="images/badge-version.svg" height="20" alt="Latest beta version" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.1"><img src="https://img.shields.io/github/v/release/neal0515/CoAgree?include_prereleases&label=beta&style=flat&labelColor=EAF2F6&color=C2552B" height="20" alt="Latest beta version" /></a>
   <a href="#license"><img src="images/badge-free.svg" height="20" alt="Free to use" /></a>
   <a href="#status"><img src="images/badge-macos.svg" height="20" alt="macOS version in development" /></a>
-  <a href="https://github.com/neal0515/CoAgree/releases"><img src="images/badge-downloads.svg" height="20" alt="Downloads of all releases" /></a>
-  <a href="https://github.com/neal0515/CoAgree/stargazers"><img src="images/badge-stars.svg" height="20" alt="Stars" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases"><img src="https://img.shields.io/github/downloads/neal0515/CoAgree/total?label=downloads&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Downloads of all releases" /></a>
+  <a href="https://github.com/neal0515/CoAgree/stargazers"><img src="https://img.shields.io/github/stars/neal0515/CoAgree?label=stars&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Stars" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/neal0515/CoAgree/releases"><img src="images/download.svg" height="52" alt="Download for Windows" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.1/CoAgree-Windows-v0.2.0-beta.1.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a>
   <br />
-  <sub>The download opens when the Public Beta is published.</sub>
+  <sub>You don't need a GitHub account.</sub>
 </p>
 
 <p>
@@ -55,12 +55,12 @@ Prefer reading? The [user guide](docs/CoAgree-User-Guide-EN.pdf) walks you throu
 
 ## Get started
 
-1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases)** and extract the ZIP. The download opens when the Public Beta is published.
+1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.1/CoAgree-Windows-v0.2.0-beta.1.zip)** and extract the ZIP. You don't need a GitHub account.
 2. **Run `CoAgree-Setup.exe`** and follow the steps.
 3. **Open CoAgree and connect your AI.** The app checks for Claude Code and Codex. If one is missing, select **Install**, then **Sign in** on its official page.
 4. **Start your first task**, as shown in the [video](https://youtu.be/vHyoDLWhTA4).
 
-The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases).
+The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.1).
 
 ### What's in the ZIP
 
