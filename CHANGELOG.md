@@ -14,10 +14,11 @@ The first Closed Beta, for Windows 11.
 - See your usage and set limits
 - See your history and results offline, and continue safely after the network drops
 - Use the app and the installer in six languages, with light and dark themes
+- Update with one click inside the app, starting with the public release
 - Read an illustrated guide in English or Traditional Chinese, or give the AI-ready guide to your own AI assistant
 
 **Known issues**
 
 - The installer isn't digitally signed, so Windows may show a warning.
-- This version doesn't update itself.
+- No updates are published during the Closed Beta. New versions go to testers directly.
 - Installation hasn't been tested on a clean Windows 11 PC yet.

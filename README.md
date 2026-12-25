@@ -183,12 +183,14 @@ No need to memorize the manual. Just ask.
 - Several conversations at a time, queued when the limit is reached
 - Usage display, limits for tokens and AI calls, and optional automatic resume after a reset
 - Offline access to history, results, settings, and simulation. If the connection drops, work is saved and can continue later
+- One-click updates in the app, starting with the public release
 - Light and dark themes
 - An interface in [six languages](#supported-languages)
 
 **Known limits**
 
-- The installer isn't signed, and this version doesn't update itself.
+- The installer isn't signed.
+- No updates are published during the Closed Beta. New versions go to testers directly.
 - Installation hasn't been tested on a clean Windows 11 PC yet, or on ARM-based PCs.
 - Choosing a way to work automatically only understands Chinese and English.
 
@@ -203,7 +205,7 @@ I build CoAgree on my own, one careful step at a time. This is where it stands a
 | **Gemini CLI** as a third AI provider | Planned for the next feature version |
 | **More AI providers and ways to work together** | Planned, added step by step |
 
-Along the way, I also want to test on a clean Windows 11 PC, sign the installer, add updates from GitHub, and have native speakers review the other languages.
+Along the way, I also want to test on a clean Windows 11 PC, sign the installer, and have native speakers review the other languages.
 
 Planned features aren't in the app yet, and plans can change. I don't give dates, because each part has to work properly before it ships.
 

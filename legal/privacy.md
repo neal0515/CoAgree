@@ -37,9 +37,9 @@ Removing CoAgree only deletes the program, its shortcuts, and the installation r
 
 ## Update checks
 
-The current Windows Beta (0.2.0-beta.1) has no update source. It doesn't check for or download updates.
+At startup and every 6 hours, CoAgree asks the official CoAgree page on GitHub whether there is a new version. GitHub receives your IP address, but not your requests, files, conversations, or an ID that identifies you. You can turn off automatic checks in Settings › Updates and about.
 
-Only a future version that is set up to use GitHub for updates would ask GitHub about new versions. You could turn this off in Settings, and GitHub would receive your IP address. This paragraph doesn't apply to the current version.
+A new version is downloaded from GitHub and installed only after you choose to update. Until the official page is public, no updates can be found, and Neal Wang gives you new versions directly.
 
 ## When you contact us
 

@@ -173,7 +173,17 @@ The simulated answers are samples and don't really respond to your request. If y
 
 ### Update
 
-CoAgree 0.2.0-beta.1 doesn't check for updates and doesn't update itself. Settings › Updates and about shows your version. When you get a new version, close CoAgree and run the new installer. Your conversations and settings are kept.
+CoAgree checks for a new version at startup and every 6 hours. It asks the official CoAgree page on GitHub. Nothing is downloaded until you choose to update.
+
+1. When there is a new version, **New version available** appears next to **Settings** on the left.
+2. Select **Settings**. It opens **Updates and about** and shows what's new.
+3. Select **Update and restart**. CoAgree downloads the update, checks that the file is complete and unchanged, installs it, and opens again.
+
+Your conversations and settings are kept. If a conversation is running, CoAgree asks first, then pauses and saves it. You can continue it after the restart.
+
+During the Closed Beta, the official page isn't public yet. **Check for updates** then says **No updates have been published yet**. That's expected. Neal Wang gives you new versions directly: close CoAgree and run the new installer over the old version.
+
+To stop the automatic checks, turn off **Check for updates automatically** in Settings › Updates and about.
 
 ### Reinstall or remove
 
@@ -260,7 +270,7 @@ Each folder you've used is a project. Select one to see its **Conversations** an
 |---|---|
 | **AI connections** | Status, sign-in, and **Manage** for each AI. **Other options** has the simulation switch and **Choose program location**. |
 | **Preferences** | **Theme**, **Language**, **Layout**, **Notifications**, **Closing the window during a conversation**, **Conversations at the same time**, **Where results are saved** |
-| **Updates and about** | Version and product information |
+| **Updates and about** | Version, updates, and product information |
 
 ### Usage
 
@@ -1014,10 +1024,10 @@ If you see **Your token limit was reached**, **AI call limit reached**, **Workin
 
 ### Update failed
 
-- **You see:** no update option, or a new version doesn't install.
-- **Possible causes:** this version doesn't support automatic updates. That's expected.
-- **Check:** look at your version in Settings › Updates and about.
-- **Fix:** get the new installer, close CoAgree, and install it over the old version. You don't need to uninstall first. Your data is kept.
+- **You see:** **No updates have been published yet**, or **Could not get the update. Your current version is unaffected**.
+- **Possible causes:** the official page isn't public during the Closed Beta, GitHub can't be reached, or the downloaded file was incomplete or changed. CoAgree doesn't install such a file.
+- **Check:** look at your version in Settings › Updates and about, and check your internet connection.
+- **Fix:** select **Check for updates** and try again. You can also get the new installer, close CoAgree, and install it over the old version. You don't need to uninstall first. Your data is kept.
 
 ### Wrong language
 
@@ -1049,6 +1059,7 @@ During the Closed Beta, reply to the person who gave you CoAgree. You don't need
 | Conversations without a folder | Stored on your PC, in `%APPDATA%\CoAgree`. Results are in `Documents\CoAgree`. |
 | Settings, notifications, and logs | Stored on your PC, in `%APPDATA%\CoAgree` |
 | Connection checks | CoAgree contacts the AI company's address to see whether it can be reached. The company can see your IP address. Your request and files aren't sent. |
+| Update checks | CoAgree asks the official CoAgree page on GitHub for new versions. GitHub can see your IP address. Your requests, files, and conversations aren't sent. You can turn this off. |
 
 CoAgree has no servers, accounts, or trackers of its own, and doesn't automatically upload diagnostic data. "Stored on your PC" doesn't mean that the work is done offline. The AIs run at Anthropic and OpenAI.
 
@@ -1112,7 +1123,7 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 ### Known limits
 
 - The installer isn't digitally signed, so Windows may show a warning.
-- This version doesn't update itself.
+- No updates are published during the Closed Beta. New versions are given to testers directly.
 - Claude Code has no command sandbox on native Windows.
 - Restoring files may also undo your own changes from the time the AIs were working.
 - Neither Claude Code nor Codex can pause in the middle of a reply. **Pause** waits for the current step.

@@ -34,7 +34,7 @@ Two AIs checking each other can catch more, but it doesn't guarantee correct res
 
 - It has only been verified on 64-bit Windows 11.
 - The installer isn't digitally signed yet, so Windows may show a security warning. First make sure Neal Wang gave you the file directly. If you aren't sure, don't install it.
-- This version has no update source and doesn't update automatically.
+- No updates are published during the Closed Beta. Neal Wang gives you new versions directly. After the public release, you can update with one click in Settings › Updates and about.
 - Simplified Chinese, Japanese, Korean, and Spanish haven't been reviewed by native speakers.
 - Features and screens may change. Some features may stop working for a while after the official AI programs update.
 
