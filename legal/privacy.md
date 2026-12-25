@@ -8,7 +8,7 @@
 
 - **Conversations with a working folder**: `.coagree` inside that folder. It holds your requests, conversations, plans, reviews, things you asked it to remember, and file copies used for restoring.
 - **Conversations without a folder**: records are in `%APPDATA%\CoAgree\unfiled`. Results and conversation documents are in Documents\CoAgree. You can change where results are saved in Settings.
-- **Settings, project list, review templates, and notifications**: `%APPDATA%\CoAgree`
+- **Settings, project list, review templates, notifications, and the last usage figures**: `%APPDATA%\CoAgree`
 - **Diagnostic logs**: `%APPDATA%\CoAgree\logs`. Recognizable keys, email addresses, and your user folder name are masked when written, but the logs may still contain other information.
 - **Unsent text on the home page**: `%APPDATA%\CoAgree\draft.json`, removed once sent or cleared.
 - **Pasted images**: `%APPDATA%\CoAgree\attachments`. Unused images are removed the next time the app opens. Others are removed when the conversation is permanently deleted.
@@ -30,6 +30,7 @@ Removing CoAgree only deletes the program, its shortcuts, and the installation r
 
 - **AI providers**: when a task runs, Claude Code or Codex may send your request, related file content, and the conversation to the matching provider, Anthropic or OpenAI. It's handled under the terms of service and privacy policy that apply to you.
 - **Account status**: CoAgree uses these official programs to check your sign-in, available models, and usage. They may connect to their provider to do so.
+- **Connection checks**: before work starts, after a connection is lost, and when checking status and usage, CoAgree connects directly to the provider you use to see whether it can be reached, then disconnects. It doesn't sign in or send your request or files. The provider can see your IP address, as it does when the official programs connect.
 - **Installing for you**: with your consent, winget, which is part of Windows, downloads the official programs from their providers.
 - **Links you select**: opened in your default browser.
 - **Your extensions**: when you turn on "Use my skills, MCP and plugins", the official programs load what you installed yourself. These may send data to their own services, so make sure you trust them.
@@ -42,11 +43,10 @@ Only a future version that is set up to use GitHub for updates would ask GitHub 
 
 ## When you contact us
 
-- What you post on the GitHub issue page, including attachments and your GitHub username, is **public**. Anyone can see it. GitHub's own privacy policy also applies.
-- When you report a security vulnerability privately, only you and Neal Wang can see it.
+- What you send to Neal Wang, including attachments and your contact details, is seen only by you and Neal Wang. It isn't made public. The privacy policy of the email or messaging service you use also applies.
 - This information is used to understand, reproduce, and fix the problem, and to reply to you.
 - There is currently no fixed retention period, and nothing is deleted automatically.
-- You can edit what you posted. To have it deleted, ask in that issue, and Neal Wang will handle it manually. Others may already have seen or saved it while it was public.
+- To have it deleted, tell Neal Wang, who will handle it manually.
 - Remove passwords, keys, and private content before you send anything.
 
 ## What CoAgree doesn't do

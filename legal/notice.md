@@ -4,7 +4,7 @@
 
 ## What CoAgree is
 
-CoAgree is a free desktop app. Two AIs divide the work and plan, carry out, review, and finish your tasks together. It operates the official Claude Code and Codex programs on your computer and doesn't provide any AI itself.
+CoAgree is a free desktop app. It lets AI discuss, divide the work, and review the results. Each conversation uses two AIs. It operates the official Claude Code and Codex programs on your computer and doesn't provide any AI itself.
 
 ## AI accounts and usage
 
@@ -33,16 +33,16 @@ Two AIs checking each other can catch more, but it doesn't guarantee correct res
 ## Limits of this Beta
 
 - It has only been verified on 64-bit Windows 11.
-- The installer isn't digitally signed yet, so Windows may show a security warning. First make sure the file came from the official download page. If you aren't sure, don't install it.
+- The installer isn't digitally signed yet, so Windows may show a security warning. First make sure Neal Wang gave you the file directly. If you aren't sure, don't install it.
 - This version has no update source and doesn't update automatically.
 - Simplified Chinese, Japanese, Korean, and Spanish haven't been reviewed by native speakers.
 - Features and screens may change. Some features may stop working for a while after the official AI programs update.
 
 ## Reporting problems and vulnerabilities
 
-Describe the problem on the public issue page: https://github.com/neal0515/CoAgree-Releases/issues
+During the Closed Beta, reply to the person who gave you this version. You don't need a GitHub account. The public issue page opens with the public release.
 
-Don't report security vulnerabilities in public. Go to https://github.com/neal0515/CoAgree-Releases/security and select "Report a vulnerability" to report them privately.
+Report security vulnerabilities privately in the same way. Don't make them public.
 
 - Include the version shown in Settings › Updates and about.
 - Describe the steps to reproduce it: what you did, what you expected, and what happened.

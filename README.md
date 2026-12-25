@@ -7,31 +7,37 @@
   <img src="images/logo.svg" width="200" alt="CoAgree" />
 </picture>
 
-<h3>Two AIs. Working together.</h3>
+<h3>Let AI discuss, divide the work, and review the results.</h3>
 
-<p>Plan, build, discuss, and review with two AIs in one desktop workspace.</p>
+<p>Choose who plans, who does the work, and who reviews. You stay in charge.</p>
+
+<p><b>Free to use. Closed source.</b></p>
 
 <p>
   <a href="#what-you-need"><img src="images/badge-windows.svg" height="20" alt="Windows 11, 64-bit" /></a>
-  <a href="https://github.com/neal0515/CoAgree-Releases/releases/tag/v0.2.0-beta.1"><img src="https://img.shields.io/github/v/release/neal0515/CoAgree-Releases?include_prereleases&label=beta&style=flat&labelColor=EAF2F6&color=C2552B" height="20" alt="Latest beta version" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases"><img src="images/badge-version.svg" height="20" alt="Latest beta version" /></a>
   <a href="#license"><img src="images/badge-free.svg" height="20" alt="Free to use" /></a>
-  <a href="#supported-languages"><img src="images/badge-languages.svg" height="20" alt="Six interface languages" /></a>
-  <a href="https://github.com/neal0515/CoAgree-Releases/releases"><img src="https://img.shields.io/github/downloads/neal0515/CoAgree-Releases/total?label=downloads&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Downloads of all releases" /></a>
-  <a href="https://github.com/neal0515/CoAgree-Releases/stargazers"><img src="https://img.shields.io/github/stars/neal0515/CoAgree-Releases?label=stars&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Stars" /></a>
+  <a href="#status"><img src="images/badge-macos.svg" height="20" alt="macOS version in development" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases"><img src="images/badge-downloads.svg" height="20" alt="Downloads of all releases" /></a>
+  <a href="https://github.com/neal0515/CoAgree/stargazers"><img src="images/badge-stars.svg" height="20" alt="Stars" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/neal0515/CoAgree-Releases/releases/download/v0.2.0-beta.1/CoAgree-Windows.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases"><img src="images/download.svg" height="52" alt="Download for Windows" /></a>
+  <br />
+  <sub>During the Closed Beta, downloads are only open to invited people. Testers get the ZIP directly.</sub>
 </p>
 
 <p>
-  <a href="docs/CoAgree-User-Guide-zh-TW.pdf">User guide (PDF, Chinese)</a>
+  <a href="docs/CoAgree-User-Guide-EN.pdf">User guide (PDF)</a>
+  &nbsp;·&nbsp;
+  <a href="COAGREE_GUIDE.md">Guide for AI assistants</a>
   &nbsp;·&nbsp;
   <a href="#get-started">Get started</a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/neal0515/CoAgree-Releases/issues/new/choose">Report a problem</a>
+  <a href="#report-a-problem">Report a problem</a>
 </p>
 
 <br />
@@ -45,7 +51,7 @@
 
 <br />
 
-CoAgree puts Claude Code and Codex on the same task. One does the work, the other checks it, and anything that doesn't pass is fixed and checked again. If they can't settle something, they stop and ask you.
+CoAgree puts Claude Code and Codex on the same task. They discuss it, divide the work, and review the results. Anything that doesn't pass is fixed and checked again. If they can't settle something, they stop and ask you.
 
 Use it for everyday work or for code: proposals, research, meeting notes, product plans, and documents. You don't need a terminal.
 
@@ -115,26 +121,60 @@ The first three finish when both AIs accept the same version. Pipeline has a sin
 
 ## Get started
 
-1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree-Releases/releases/download/v0.2.0-beta.1/CoAgree-Windows.zip)** and extract the ZIP. You don't need a GitHub account.
-2. **Run `CoAgree-Setup-x64.exe`** and follow the steps.
+1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases)** and extract the ZIP. During the Closed Beta, downloads are only open to invited people. Testers get the ZIP directly.
+2. **Run `CoAgree-Setup.exe`** and follow the steps.
 3. **Open CoAgree and connect your AI.** The app checks for Claude Code and Codex. If one is missing, select **Install**, then **Sign in** on its official page.
 4. **Describe your task**, choose a folder and [a way to work](#four-ways-to-work), and start.
 5. **Read the result**, check the file changes, or ask for a further change.
 
-The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree-Releases/releases/tag/v0.2.0-beta.1).
+The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page or got it directly from Neal Wang. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases).
 
-The [user guide](docs/CoAgree-User-Guide-zh-TW.pdf) shows every step with pictures. It's in Traditional Chinese for now. The ZIP includes a copy.
+### What's in the ZIP
+
+| File | What it is |
+|---|---|
+| `START-HERE.txt` | Read this first. A short overview in English and Traditional Chinese |
+| `CoAgree-Setup.exe` | The installer for Windows |
+| `CoAgree-User-Guide-EN.pdf` | [User guide](docs/CoAgree-User-Guide-EN.pdf) with pictures, in English |
+| `CoAgree-User-Guide-ZH-TW.pdf` | The same guide in Traditional Chinese |
+| `COAGREE_GUIDE.md` | [User guide for AI assistants](COAGREE_GUIDE.md) |
 
 ### What you need
 
+- An internet connection while the AIs are working
 - A 64-bit (x64) PC with Windows 11. Other versions of Windows haven't been tested.
 - A Claude account that can use Claude Code, a ChatGPT account that can use Codex, or both. With one account, two models from the same company can work together.
 
-**CoAgree is free. The AI services are not part of it.** They have their own plans, usage limits, and account rules, and two AIs use more of your allowance than one. CoAgree never switches you to a paid API.
+**CoAgree is free. The AI services are not part of it.** It doesn't include a Claude or ChatGPT subscription, model allowance, or API access. Those services have their own plans, usage limits, and account rules, and two AIs use more of your allowance than one. CoAgree never switches you to a paid API.
+
+## Learn CoAgree with AI
+
+Don’t feel like reading a manual? Let your favorite AI read it for you.
+
+Download the CoAgree User Guide, upload it to ChatGPT, Claude, Gemini, or another AI assistant that supports document uploads, and ask anything about CoAgree.
+
+**[CoAgree AI-ready User Guide](COAGREE_GUIDE.md)**
+
+To save the file, open it and select **Download raw file**. The ZIP includes a copy too.
+
+**Example questions:**
+
+- How do I get started?
+- Which collaboration mode should I choose?
+- How do I configure my AI pipeline?
+- How can I use CoAgree for my daily work?
+- Why has my task stopped?
+
+No need to memorize the manual. Just ask.
+
+<sub>Not every AI assistant supports document uploads, and an AI can give wrong answers. If something doesn't match your screen, trust your screen.</sub>
 
 ## Status
 
-CoAgree is in beta, for Windows only.
+| Platform | Status |
+|---|---|
+| Windows 11 (64-bit) | Closed Beta |
+| macOS | In development. No release date yet |
 
 **Working now**
 
@@ -142,15 +182,30 @@ CoAgree is in beta, for Windows only.
 - Attachments, file comparison, restore, and saved conversations
 - Several conversations at a time, queued when the limit is reached
 - Usage display, limits for tokens and AI calls, and optional automatic resume after a reset
+- Offline access to history, results, settings, and simulation. If the connection drops, work is saved and can continue later
 - Light and dark themes
 - An interface in [six languages](#supported-languages)
 
 **Known limits**
 
 - The installer isn't signed, and this version doesn't update itself.
-- Installation hasn't been tested on a clean Windows 11 PC yet.
+- Installation hasn't been tested on a clean Windows 11 PC yet, or on ARM-based PCs.
 - Choosing a way to work automatically only understands Chinese and English.
-- There is no macOS version.
+
+## Roadmap
+
+I build CoAgree on my own, one careful step at a time. This is where it stands and what comes next.
+
+| | Status |
+|---|---|
+| **CoAgree for Windows**, with Claude Code and Codex | Available in the Closed Beta |
+| **CoAgree for macOS** | In development |
+| **Gemini CLI** as a third AI provider | Planned for the next feature version |
+| **More AI providers and ways to work together** | Planned, added step by step |
+
+Along the way, I also want to test on a clean Windows 11 PC, sign the installer, add updates from GitHub, and have native speakers review the other languages.
+
+Planned features aren't in the app yet, and plans can change. I don't give dates, because each part has to work properly before it ships.
 
 ## Supported languages
 
@@ -211,23 +266,24 @@ Remove it in Windows Settings › Apps. Your conversations and files are kept. T
 
 ## Report a problem
 
-[Open an issue](https://github.com/neal0515/CoAgree-Releases/issues/new/choose) to report a bug, suggest a feature, or tell us what was confusing. A few sentences are enough.
+**Closed Beta testers:** reply to the person who sent you CoAgree. You don't need a GitHub account.
+
+If you have access to this page, you can also [open an issue](https://github.com/neal0515/CoAgree/issues/new/choose) to report a bug, suggest a feature, or tell us what was confusing. A few sentences are enough.
 
 **Issues are public.** Don't post API keys, tokens, private conversations, personal files, or screenshots that show them. Report [security problems](SECURITY.md) privately.
 
-## What's next
-
-- Test on a clean Windows 11 PC and improve CoAgree with your feedback
-- Sign the installer and add updates from GitHub
-- Have the other languages reviewed by native speakers
-- macOS, after the Windows version is stable
-
-These are plans, not promises.
-
 ## License
 
-CoAgree is free to use during the beta, under the [Windows Beta license](LICENSE). Please share the link to this page, not the files.
+CoAgree is free to use and independently developed. Its source code is proprietary and is not publicly available.
 
-The source code is not publicly available. Third-party components keep their own licenses, which are included in the installation folder.
+The [CoAgree Software License](LICENSE) lets you use it for personal, educational, and work purposes. Please don't resell, repackage, or modify it. During the Closed Beta, don't forward the files either. Giving `COAGREE_GUIDE.md` to your own AI assistant is fine.
 
-<sub>CoAgree is an independent project. It is not affiliated with or endorsed by Anthropic or OpenAI. Claude and Claude Code are trademarks of Anthropic. ChatGPT, Codex, and OpenAI are trademarks of OpenAI. Windows is a trademark of Microsoft.</sub>
+This repository contains the product page and downloads. It doesn't contain the source code. Third-party components keep their own licenses, which are included in the installation folder.
+
+## Creator
+
+Created by [Neal Wang](https://github.com/neal0515)
+
+Copyright © 2026 Neal Wang. All rights reserved.
+
+<sub>CoAgree is an independent project. It is not an official product of Anthropic, OpenAI, or Microsoft. Claude and Claude Code are trademarks of Anthropic. ChatGPT, Codex, and OpenAI are trademarks of OpenAI. Windows is a trademark of Microsoft.</sub>

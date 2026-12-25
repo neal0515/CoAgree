@@ -2,7 +2,7 @@
 
 ## 0.2.0-beta.1 (December 25, 2026)
 
-The first public beta, for Windows 11.
+The first Closed Beta, for Windows 11.
 
 **What you can do**
 
@@ -12,7 +12,9 @@ The first public beta, for Windows 11.
 - Compare and restore file changes
 - Run several conversations at a time, and continue them after a restart
 - See your usage and set limits
+- See your history and results offline, and continue safely after the network drops
 - Use the app and the installer in six languages, with light and dark themes
+- Read an illustrated guide in English or Traditional Chinese, or give the AI-ready guide to your own AI assistant
 
 **Known issues**
 

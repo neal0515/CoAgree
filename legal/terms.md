@@ -2,13 +2,9 @@
 
 > Windows Beta. Terms version 2026-12-25, effective December 25, 2026. Developer: Neal Wang (individual developer).
 
-## 1. Windows Beta license
+## 1. Software license
 
-This version is provided free of charge by Neal Wang, an individual developer. You may install it and try it on computers you use yourself.
-
-Don't forward, upload, or distribute the download package, the installer, or the included documents. If someone else wants to use it, share the link to the official download page: https://github.com/neal0515/CoAgree-Releases
-
-Included third-party components are provided under their own licenses.
+Your right to use CoAgree comes from the "Software license", which is part of these terms. Please read it too. CoAgree is free to use and closed source.
 
 ## 2. Third-party services
 
@@ -46,4 +42,4 @@ You can remove CoAgree at any time in Windows Settings › Apps. Your conversati
 
 ## 9. Contact
 
-If you have questions about these terms, contact Neal Wang at https://github.com/neal0515/CoAgree-Releases/issues.
+If you have questions about these terms, reply to the person who gave you this version, or contact Neal Wang directly.
