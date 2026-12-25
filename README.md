@@ -12,9 +12,12 @@
 <p>Plan, build, discuss, and review with two AIs in one desktop workspace.</p>
 
 <p>
-  <img src="images/badge-windows.svg" height="22" alt="Windows 11, 64-bit" />
-  <img src="images/badge-version.svg" height="22" alt="Beta 0.2.0-beta.1" />
-  <img src="images/badge-free.svg" height="22" alt="Free to use" />
+  <a href="#what-you-need"><img src="images/badge-windows.svg" height="20" alt="Windows 11, 64-bit" /></a>
+  <a href="https://github.com/neal0515/CoAgree-Releases/releases/tag/v0.2.0-beta.1"><img src="https://img.shields.io/github/v/release/neal0515/CoAgree-Releases?include_prereleases&label=beta&style=flat&labelColor=EAF2F6&color=C2552B" height="20" alt="Latest beta version" /></a>
+  <a href="#license"><img src="images/badge-free.svg" height="20" alt="Free to use" /></a>
+  <a href="#supported-languages"><img src="images/badge-languages.svg" height="20" alt="Six interface languages" /></a>
+  <a href="https://github.com/neal0515/CoAgree-Releases/releases"><img src="https://img.shields.io/github/downloads/neal0515/CoAgree-Releases/total?label=downloads&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Downloads of all releases" /></a>
+  <a href="https://github.com/neal0515/CoAgree-Releases/stargazers"><img src="https://img.shields.io/github/stars/neal0515/CoAgree-Releases?label=stars&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Stars" /></a>
 </p>
 
 <p>
