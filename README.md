@@ -42,90 +42,23 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/hero-dark.png" />
-  <img src="images/hero-light.png" width="920" alt="A CoAgree conversation where Claude Code and Codex share the work" />
-</picture>
+<a href="https://youtu.be/vHyoDLWhTA4"><img src="images/video.png" width="920" alt="Watch the CoAgree introduction video, 2 minutes 27 seconds" /></a>
+<p><sub><a href="https://youtu.be/vHyoDLWhTA4">Watch the introduction on YouTube</a> (2:27, English captions)</sub></p>
 
 </div>
 
 <br />
 
-CoAgree puts Claude Code and Codex on the same task. They discuss it, divide the work, and review the results. Anything that doesn't pass is fixed and checked again. If they can't settle something, they stop and ask you.
+CoAgree puts Claude Code and Codex on the same task, and you don't need a terminal. The video shows a real task from start to finish, and when to use each of the four ways to work. If the AIs can't settle something, they stop and ask you.
 
-Use it for everyday work or for code: proposals, research, meeting notes, product plans, and documents. You don't need a terminal.
-
-## See it work
-
-<div align="center">
-  <img src="images/demo.gif" width="920" alt="A request becomes a plan, the user approves it, and the second AI reviews the result" />
-  <p><sub>A real run, sped up. The book club is fictional.</sub></p>
-</div>
-
-## What it helps with
-
-| If this sounds familiar | With CoAgree |
-|---|---|
-| **"What if the AI missed something?"** | A second AI reviews the result against the same request. |
-| **"I don't know where to start."** | The AIs plan and discuss it first. You decide what happens next. |
-| **"This task has too many parts."** | Pipeline gives planning, doing, and reviewing to separate models. |
-| **"I keep copying text between AI tools."** | Both AIs work in one conversation, with the same files and context. |
-| **"What did it change in my files?"** | Every change is listed, with before and after. Most can be restored. |
-| **"I'm not comfortable with a terminal."** | Setup, sign-in, approvals, and results all happen in the app. |
-
-## Four ways to work
-
-| | Best for | What happens | Changes your files? |
-|---|---|---|---|
-| **Plan only** | Research, outlines, advice | Both AIs agree on a plan or a text | No |
-| **Do it now** | Small, clear tasks | One AI does the work and the other checks it | Yes |
-| **Consensus** | Larger or unclear tasks | Both agree on a plan first, then do the work and check it | Yes, after both agree |
-| **Pipeline** | Tasks with separate stages | You choose who plans, who builds, and who reviews | Yes, after you approve the plan |
-
-The first three finish when both AIs accept the same version. Pipeline has a single reviewer, so it ends with "Review passed" and is never called a consensus.
-
-## A closer look
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="images/home.png" alt="Home page with a request and the four ways to work" />
-      <p><b>Start with a request.</b> Choose a folder and how the AIs should work.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="images/setup.png" alt="Collaboration setup with a role for each AI" />
-      <p><b>Decide who does what.</b> Swap roles or choose models before you begin.</p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="images/discussion.png" alt="One AI reviewing the other's work" />
-      <p><b>Follow the review.</b> See what each AI checked and why.</p>
-    </td>
-    <td valign="top">
-      <img src="images/approval.png" alt="A Pipeline plan waiting for approval" />
-      <p><b>Approve the plan.</b> In Pipeline, no file changes until you say so.</p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="images/result.png" alt="The finished result" />
-      <p><b>Get the result.</b> Read it, copy it, or open the file.</p>
-    </td>
-    <td valign="top">
-      <img src="images/changes.png" alt="A list of file changes with their content" />
-      <p><b>Check every change.</b> Compare files, and restore most changes if needed.</p>
-    </td>
-  </tr>
-</table>
+Prefer reading? The [user guide](docs/CoAgree-User-Guide-EN.pdf) walks you through it with pictures.
 
 ## Get started
 
 1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases)** and extract the ZIP. During the Closed Beta, downloads are only open to invited people. Testers get the ZIP directly.
 2. **Run `CoAgree-Setup.exe`** and follow the steps.
 3. **Open CoAgree and connect your AI.** The app checks for Claude Code and Codex. If one is missing, select **Install**, then **Sign in** on its official page.
-4. **Describe your task**, choose a folder and [a way to work](#four-ways-to-work), and start.
-5. **Read the result**, check the file changes, or ask for a further change.
+4. **Start your first task**, as shown in the [video](https://youtu.be/vHyoDLWhTA4).
 
 The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page or got it directly from Neal Wang. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases).
 
@@ -178,7 +111,7 @@ No need to memorize the manual. Just ask.
 
 **Working now**
 
-- All four ways to work, with models from both companies or from the same one
+- Models from both companies, or two from the same one
 - Attachments, file comparison, restore, and saved conversations
 - Several conversations at a time, queued when the limit is reached
 - Usage display, limits for tokens and AI calls, and optional automatic resume after a reset
@@ -228,7 +161,7 @@ CoAgree follows your system language. You can also choose one yourself in **Sett
 
 - **Your data stays on your PC, except what the AIs need.** CoAgree has no server and doesn't upload diagnostic data automatically. During a task, Claude Code or Codex may send your request, related files, and the conversation to Anthropic or OpenAI.
 - **Your sign-in stays with the official programs.** CoAgree doesn't read passwords, cookies, or tokens.
-- **You control what the AIs may do.** By default, CoAgree asks before riskier actions. Plan only never changes your files.
+- **You control what the AIs may do.** By default, CoAgree asks before riskier actions.
 - **Claude Code has no command sandbox on native Windows.** A command you allow can affect things outside the working folder. Don't use CoAgree on projects you don't trust.
 - **Restore isn't a backup.** Some changes can't be restored, and restoring may also undo your own edits. Keep a backup.
 
@@ -240,12 +173,6 @@ Read the full [privacy information](legal/privacy.md), [terms of use](legal/term
 <summary><b>Does agreement mean the answer is correct?</b></summary>
 <br />
 No. Discussion and review help reduce oversights, but different AIs can make the same mistake. Check important content yourself.
-</details>
-
-<details>
-<summary><b>Do I need both Claude and ChatGPT?</b></summary>
-<br />
-No. One is enough. Using both gives you a reviewer from a different company.
 </details>
 
 <details>
