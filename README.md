@@ -19,7 +19,7 @@
   <a href="#license"><img src="images/badge-free.svg" height="20" alt="Free to use" /></a>
   <a href="#status"><img src="images/badge-macos.svg" height="20" alt="macOS version in development" /></a>
   <a href="https://github.com/neal0515/CoAgree/releases"><img src="https://img.shields.io/github/downloads/neal0515/CoAgree/total?label=downloads&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Downloads of all releases" /></a>
-  <a href="https://github.com/neal0515/CoAgree/stargazers"><img src="https://img.shields.io/github/stars/neal0515/CoAgree?label=stars&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Stars" /></a>
+  <a href="https://github.com/neal0515/CoAgree"><img src="https://img.shields.io/github/stars/neal0515/CoAgree?label=stars&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Stars" /></a>
 </p>
 
 <p>
