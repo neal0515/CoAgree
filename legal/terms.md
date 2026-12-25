@@ -4,27 +4,27 @@
 
 ## 1. Software license
 
-Your right to use CoAgree comes from the "Software license", which is part of these terms. Please read it too. CoAgree is free to use and closed source.
+Your right to use CoAgree comes from the "Software license", which is part of these terms. Please read it too. CoAgree is free to use and closed source, and its copyright belongs to Neal Wang.
 
 ## 2. Third-party services
 
-Claude Code and Codex are provided by Anthropic and OpenAI under their own terms, plans, and limits. CoAgree is an independent project. It isn't affiliated with, partnered with, or endorsed by either company.
+Claude Code and Codex are provided by Anthropic and OpenAI under their own terms, plans, fees, and limits. You're responsible for any charges between you and these services. CoAgree is an independent project. It isn't affiliated with, partnered with, or endorsed by either company.
 
 ## 3. Your responsibilities
 
 - Only work with files and data you have the right to use.
 - Follow the law and the terms of the third-party services.
-- Decide for yourself whether a command or file change is appropriate before you approve it.
-- Keep backups of important files, and understand the restore risks described in "Good to know".
+- Choose permissions that suit where the project came from. Decide for yourself whether a command or file change is appropriate before you approve it.
+- Keep backups of important files. Restore doesn't replace a backup. See "Good to know" for its limits.
 - Check AI results before you use them.
 
 ## 4. AI-generated content
 
-AIs may produce content that is wrong, outdated, or inappropriate. When CoAgree shows that the AIs agree or that a review passed, the checks set for that task were completed. It doesn't mean the content is correct, and it isn't professional advice.
+AIs may produce content that is wrong, outdated, or inappropriate. When CoAgree shows "Both agents agree", "Agreed with reservations", or "Review passed", the checks set for that task were completed. It doesn't mean the content is correct, and it isn't professional advice.
 
 ## 5. Beta
 
-This is a test version, provided as is and without warranty of any kind. To the extent the law allows, the developer isn't liable for damages arising from using or being unable to use this version. Features may change or be removed.
+This is a test version, provided as is and without warranty of any kind. To the extent the law allows, the developer isn't liable for damages arising from using or being unable to use this version. Liability and rights that the law doesn't allow to be excluded or limited aren't affected. Features may change or be removed.
 
 ## 6. Data
 

@@ -67,10 +67,10 @@ Use it for everyday work or for code: proposals, research, meeting notes, produc
 | If this sounds familiar | With CoAgree |
 |---|---|
 | **"What if the AI missed something?"** | A second AI reviews the result against the same request. |
-| **"I don't know where to start."** | Two AIs plan and discuss it first. You decide what happens next. |
+| **"I don't know where to start."** | The AIs plan and discuss it first. You decide what happens next. |
 | **"This task has too many parts."** | Pipeline gives planning, doing, and reviewing to separate models. |
 | **"I keep copying text between AI tools."** | Both AIs work in one conversation, with the same files and context. |
-| **"What did it change in my files?"** | Every change is listed, with before and after, and can be restored. |
+| **"What did it change in my files?"** | Every change is listed, with before and after. Most can be restored. |
 | **"I'm not comfortable with a terminal."** | Setup, sign-in, approvals, and results all happen in the app. |
 
 ## Four ways to work
@@ -114,7 +114,7 @@ The first three finish when both AIs accept the same version. Pipeline has a sin
     </td>
     <td valign="top">
       <img src="images/changes.png" alt="A list of file changes with their content" />
-      <p><b>Check every change.</b> Compare files and restore them if needed.</p>
+      <p><b>Check every change.</b> Compare files, and restore most changes if needed.</p>
     </td>
   </tr>
 </table>
@@ -145,7 +145,7 @@ The installer isn't digitally signed yet, so Windows may show a warning. Continu
 - A 64-bit (x64) PC with Windows 11. Other versions of Windows haven't been tested.
 - A Claude account that can use Claude Code, a ChatGPT account that can use Codex, or both. With one account, two models from the same company can work together.
 
-**CoAgree is free. The AI services are not part of it.** It doesn't include a Claude or ChatGPT subscription, model allowance, or API access. Those services have their own plans, usage limits, and account rules, and two AIs use more of your allowance than one. CoAgree never switches you to a paid API.
+**CoAgree is free. The AI services are not part of it.** It doesn't include a Claude or ChatGPT subscription, model allowance, or API access. Those services have their own plans, usage limits, and account rules, and automatic discussion and repeated reviews can increase your usage. CoAgree doesn't switch you to a paid API on its own, but your sign-in method and account settings can still lead to charges from the provider.
 
 ## Learn CoAgree with AI
 
@@ -183,7 +183,7 @@ No need to memorize the manual. Just ask.
 - Several conversations at a time, queued when the limit is reached
 - Usage display, limits for tokens and AI calls, and optional automatic resume after a reset
 - Offline access to history, results, settings, and simulation. If the connection drops, work is saved and can continue later
-- One-click updates in the app, starting with the public release
+- Update checks in the app. The update method for the public release is still being verified
 - Light and dark themes
 - An interface in [six languages](#supported-languages)
 
@@ -230,7 +230,7 @@ CoAgree follows your system language. You can also choose one yourself in **Sett
 - **Your sign-in stays with the official programs.** CoAgree doesn't read passwords, cookies, or tokens.
 - **You control what the AIs may do.** By default, CoAgree asks before riskier actions. Plan only never changes your files.
 - **Claude Code has no command sandbox on native Windows.** A command you allow can affect things outside the working folder. Don't use CoAgree on projects you don't trust.
-- **Restoring can undo your own edits.** If you edit a file while the AIs are working, restoring it may undo your changes too. Keep a backup.
+- **Restore isn't a backup.** Some changes can't be restored, and restoring may also undo your own edits. Keep a backup.
 
 Read the full [privacy information](legal/privacy.md), [terms of use](legal/terms.md), and [good to know](legal/notice.md).
 
@@ -239,7 +239,7 @@ Read the full [privacy information](legal/privacy.md), [terms of use](legal/term
 <details>
 <summary><b>Does agreement mean the answer is correct?</b></summary>
 <br />
-No. Two AIs can catch more, but both can be wrong. Check important content yourself.
+No. Discussion and review help reduce oversights, but different AIs can make the same mistake. Check important content yourself.
 </details>
 
 <details>

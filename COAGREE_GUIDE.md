@@ -60,9 +60,9 @@ CoAgree doesn't contain an AI of its own. It runs the official Claude Code and C
 
 | Without CoAgree | With CoAgree |
 |---|---|
-| You paste an answer from one AI into another to check it, then paste the changes back | Both AIs work in one conversation with the same request and files |
+| You paste an answer from one AI into another to check it, then paste the changes back | The AI roles work in one conversation with the same request and files |
 | The work is finished when the AI says so | Required review items must pass before the task is complete |
-| You can't tell what changed in your files | Every change is listed and can be compared and restored |
+| You can't tell what changed in your files | Every change is listed and can be compared. Most can be restored |
 | You keep asking for the next step | Work continues while there is progress, and stops when you're needed |
 
 ### How the parts fit together
@@ -74,7 +74,7 @@ CoAgree doesn't contain an AI of its own. It runs the official Claude Code and C
 
 ### What it doesn't do
 
-- It doesn't guarantee that a result is correct. Two AIs can agree and both be wrong.
+- It doesn't guarantee that a result is correct. Different AIs can make the same mistake or share a blind spot.
 - It doesn't include a Claude or ChatGPT subscription, usage allowance, or API access.
 - For a question that takes one sentence to answer, asking Claude or ChatGPT directly is faster.
 
@@ -179,9 +179,11 @@ CoAgree checks for a new version at startup and every 6 hours. It asks the offic
 2. Select **Settings**. It opens **Updates and about** and shows what's new.
 3. Select **Update and restart**. CoAgree downloads the update, checks that the file is complete and unchanged, installs it, and opens again.
 
+These steps apply once the official page has published a version. The update method for the public release is still being verified, so it may change.
+
 Your conversations and settings are kept. If a conversation is running, CoAgree asks first, then pauses and saves it. You can continue it after the restart.
 
-During the Closed Beta, the official page isn't public yet. **Check for updates** then says **No updates have been published yet**. That's expected. Neal Wang gives you new versions directly: close CoAgree and run the new installer over the old version.
+During the Closed Beta, the official page isn't public yet. **Check for updates** then says **No updates have been published yet**. That's expected. The developer gives you new versions directly: close CoAgree and run the new installer over the old version.
 
 To stop the automatic checks, turn off **Check for updates automatically** in Settings › Updates and about.
 
@@ -626,13 +628,16 @@ The content of sensitive files isn't shown. Very large or binary files can't be 
 
 1. If the task is still running, select **Pause** first.
 2. In **File changes**, select **Restore** for one file or **Restore all**.
-3. Confirm. The files return to how they were before this conversation.
+3. Confirm. The files return to how they were before the AI first changed files in this conversation. Follow-up requests don't move that point.
 
 What you should know:
 
-- **Your own edits can be lost.** If you changed a file while the AIs were working, restoring may undo your changes too.
+- **Your own edits can be lost.** Restoring may also undo files you changed or added while the AIs were working, or before your next follow-up.
+- Files the AI added are deleted directly. They don't go to the Recycle Bin.
+- A renamed file counts as one deleted file and one added file. Restore both.
+- After restoring, you can't go back to how the files were just before.
 - A file that was changed after the conversation isn't overwritten. It shows **Changed since**.
-- Some things can't be restored: files over 100 MB, excluded sensitive files, and anything outside the folder, such as installed programs or sent messages.
+- Some things can't be restored: files that were already over 100 MB, excluded sensitive files, tool folders such as `.git` and `node_modules`, build output, and anything outside the folder, such as installed programs or sent messages.
 
 ### Avoid unwanted changes
 
@@ -1054,14 +1059,14 @@ During the Closed Beta, reply to the person who gave you CoAgree. You don't need
 
 | Data | Where it goes |
 |---|---|
-| Your request, related files, and the conversation | Claude Code or Codex may send them to Anthropic or OpenAI while a task runs. Their terms and privacy policies apply. |
+| Your instructions, attachments, and related data the AI needs | They may be sent to the AI's provider, Anthropic or OpenAI, while a task runs. The provider's policies and your account settings decide how long data is kept and whether it's used to improve models. |
 | Conversations with a folder | Stored on your PC, in `.coagree` inside that folder |
 | Conversations without a folder | Stored on your PC, in `%APPDATA%\CoAgree`. Results are in `Documents\CoAgree`. |
 | Settings, notifications, and logs | Stored on your PC, in `%APPDATA%\CoAgree` |
 | Connection checks | CoAgree contacts the AI company's address to see whether it can be reached. The company can see your IP address. Your request and files aren't sent. |
 | Update checks | CoAgree asks the official CoAgree page on GitHub for new versions. GitHub can see your IP address. Your requests, files, and conversations aren't sent. You can turn this off. |
 
-CoAgree has no servers, accounts, or trackers of its own, and doesn't automatically upload diagnostic data. "Stored on your PC" doesn't mean that the work is done offline. The AIs run at Anthropic and OpenAI.
+CoAgree has no servers, accounts, or telemetry of its own, and doesn't automatically upload diagnostic data or error reports. Claude Code and Codex may send their own usage statistics. Their settings control that. "Stored on your PC" doesn't mean that the work is done offline. The AIs run at Anthropic and OpenAI.
 
 ### Sign-in
 
@@ -1069,7 +1074,7 @@ You sign in on the official pages. Claude Code and Codex keep the sign-in. CoAgr
 
 ### File safety
 
-- The AIs work in the folder you choose. Sensitive files such as `.env` are excluded by name. CoAgree can't recognize every secret.
+- The AIs work in the folder you choose. That folder isn't a security sandbox at the operating system level. Sensitive files such as `.env` are excluded by name. CoAgree can't recognize every secret.
 - A command you allow can affect more than the folder. On native Windows, Claude Code has no command sandbox.
 - A `.coagree` folder contains your requests, conversations, and file copies. Remove it before you share a project folder or publish it.
 
@@ -1125,7 +1130,7 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 - The installer isn't digitally signed, so Windows may show a warning.
 - No updates are published during the Closed Beta. New versions are given to testers directly.
 - Claude Code has no command sandbox on native Windows.
-- Restoring files may also undo your own changes from the time the AIs were working.
+- Restore isn't a backup. Some changes can't be restored, and restoring may also undo your own changes.
 - Neither Claude Code nor Codex can pause in the middle of a reply. **Pause** waits for the current step.
 - Choosing a mode automatically only understands Chinese and English.
 - Codex starts slowly on Windows if the project contains a `.agents/skills` folder.
@@ -1167,7 +1172,7 @@ No. One account that can use Claude Code or Codex is enough.
 That depends on whether the account can use Codex or Claude Code. The AI company decides this and may change it. Check its website.
 
 **Can I use my API key?**
-CoAgree has no field for API keys and never asks for one. It uses the sign-in of Claude Code and Codex. If that sign-in may be billed per use, CoAgree warns you.
+CoAgree has no field for API keys and never asks for one. It uses the sign-in of Claude Code and Codex. If that sign-in may be billed per use, CoAgree warns you. It can't detect every charge, such as extra usage turned on in your account.
 
 **Does agreement mean that the result is correct?**
 No. It means that both AIs accepted the same version and the required items passed. Check important content yourself, especially for legal, medical, financial, or safety matters.

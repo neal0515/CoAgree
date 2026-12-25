@@ -2,7 +2,7 @@
 
 > Windows Beta. Version 2026-12-25, in effect from December 25, 2026. Developer: Neal Wang (individual developer).
 
-**CoAgree has no servers, accounts, or trackers of its own, and doesn't automatically upload diagnostic data to the project maintainer.** When a task runs, content is sent to the AI provider you use, as described below.
+**CoAgree has no servers, accounts, telemetry, or usage analytics of its own, and doesn't automatically upload diagnostic data or error reports to the developer.** Conversations are saved on your computer, but real AI runs in the provider's cloud, so data is sent when a task runs, as described below.
 
 ## Data stored on your computer
 
@@ -28,18 +28,23 @@ Removing CoAgree only deletes the program, its shortcuts, and the installation r
 
 ## Data that leaves your computer
 
-- **AI providers**: when a task runs, Claude Code or Codex may send your request, related file content, and the conversation to the matching provider, Anthropic or OpenAI. It's handled under the terms of service and privacy policy that apply to you.
+- **AI providers**: when you use real AI, your instructions, attachments, and related data the AI needs for the task may be sent to its service provider, depending on how the AI service you chose works. That's Anthropic for Claude Code and OpenAI for Codex. Don't provide confidential information you aren't authorized to share, personal data, passwords, or keys.
+- **Retention and training**: whether a provider keeps the data, for how long, and whether it's used to improve models depend on its policies, your plan, and your account settings. CoAgree can't make promises on their behalf. Check the provider's privacy settings.
+- **The official programs' own statistics**: Claude Code and Codex may send usage statistics and error reports to their provider or its partners on their own. Their own settings control this. CoAgree doesn't change those settings.
 - **Account status**: CoAgree uses these official programs to check your sign-in, available models, and usage. They may connect to their provider to do so.
 - **Connection checks**: before work starts, after a connection is lost, and when checking status and usage, CoAgree connects directly to the provider you use to see whether it can be reached, then disconnects. It doesn't sign in or send your request or files. The provider can see your IP address, as it does when the official programs connect.
 - **Installing for you**: with your consent, winget, which is part of Windows, downloads the official programs from their providers.
+- **AI using the network**: when you allow commands or web lookups to use the network, the AI may connect to other websites and services.
 - **Links you select**: opened in your default browser.
-- **Your extensions**: when you turn on "Use my skills, MCP and plugins", the official programs load what you installed yourself. These may send data to their own services, so make sure you trust them.
+- **Your extensions**: off by default. When you turn on "Use my skills, MCP and plugins", the official programs load what you installed yourself and its settings, which may include hooks. These may run commands or send data to their own services, so make sure you trust them.
+
+Simulation mode only produces sample content on your computer. It doesn't send your request or files to an AI service, and it doesn't check your AI accounts automatically. Update checks still take place.
 
 ## Update checks
 
 At startup and every 6 hours, CoAgree asks the official CoAgree page on GitHub whether there is a new version. GitHub receives your IP address, but not your requests, files, conversations, or an ID that identifies you. You can turn off automatic checks in Settings › Updates and about.
 
-A new version is downloaded from GitHub and installed only after you choose to update. Until the official page is public, no updates can be found, and Neal Wang gives you new versions directly.
+CoAgree doesn't download or install a new version by itself. During the Closed Beta, the developer gives you new versions. After the public release, new versions will come through whichever update method is actually provided.
 
 ## When you contact us
 
@@ -52,7 +57,7 @@ A new version is downloaded from GitHub and installed only after you choose to u
 ## What CoAgree doesn't do
 
 - It doesn't read, store, or send your passwords, cookies, or sign-in credentials.
-- By default it doesn't give AIs sensitive files such as `.env` or keys. This is based on file names and can't recognize every secret.
+- By default it doesn't give AIs sensitive files such as `.env` or keys. This is based on file names and can't recognize every secret. When commands are allowed, or with high permissions such as "Full access", it can't guarantee that these files are blocked.
 - It doesn't provide, download, or collect your extensions or their credentials.
 
 ## Interface language

@@ -4,46 +4,66 @@
 
 ## What CoAgree is
 
-CoAgree is a free desktop app. It lets AI discuss, divide the work, and review the results. Each conversation uses two AIs. It operates the official Claude Code and Codex programs on your computer and doesn't provide any AI itself.
+CoAgree is a free desktop app that lets AI discuss, divide the work, and review the results. You assign AI roles to suit each way of working, for planning, execution, and review. It currently supports the official Claude Code and Codex. CoAgree doesn't provide any AI model service itself.
+
+- **Providers**: connect either Claude Code or Codex, and you can use every way of working.
+- **Roles**: "Plan only", "Do it now", and "Consensus" use two roles, a lead and a reviewer. "Pipeline" has three: a planner, an executor, and a reviewer.
+- **Models**: you can choose a provider and a model for each role, or use the same provider for all of them. The models available depend on your account.
 
 ## AI accounts and usage
 
-- You need your own Claude or ChatGPT account with access to Claude Code or Codex. One of them is enough to start.
-- Both AIs use your subscription's allowance, usually more than a single AI would.
-- When both roles use an account from the same company, they share one allowance.
-- CoAgree is free and never switches you to a paid API. If you sign in with API access yourself, that company charges you.
+- You need your own Claude or ChatGPT account with access to Claude Code or Codex.
+- Automatic discussion, division of work, and repeated reviews can increase your AI usage. Actual allowances, costs, and limits depend on the models you choose, your account plan, and how you sign in. CoAgree itself doesn't charge for the software.
+- Models on the same account usually share an allowance, and some may have limits of their own. Conversations that run at the same time use that same allowance, so more of them use it up faster.
+- CoAgree doesn't switch you to a paid API on its own. When it starts the official programs, it also leaves out Claude and OpenAI settings from environment variables, including API keys.
+- A provider may still charge you if you sign in with API access, if the official program's own settings use an API key or another service, or if extra usage is turned on in your account. CoAgree asks before it starts if it detects a sign-in that may be billed by API usage, but it can't detect every charge. Check how you're signed in and your account settings.
 
 ## Files and commands
 
-- In every mode except "Plan only", the AIs can read, create, change, and delete files in the folder you choose, and can run commands.
-- **On native Windows, Claude Code doesn't support its command sandbox.** Commands you allow may run with your Windows account's permissions and affect things outside the working folder.
-- Start with a test folder, and check what will happen before you approve it.
-- Don't allow commands in projects from sources you don't trust.
+- **Plan only**: your files aren't changed. Claude Code gets reading tools only, and Codex uses its official read-only sandbox. This doesn't rely on written instructions alone. The AI still reads file contents, and CoAgree still saves the plan and the conversation.
+- **Every other way of working**: within the permissions you allow, the AI may read, create, change, and delete files, and run commands.
+- **By default, ordinary commands run without asking each time**, such as tests and builds. To confirm each one, choose "Custom" under "Permissions" in the setup, and turn off "Allow ordinary commands".
+- CoAgree asks before it runs commands it knows are high-risk, but it can't recognize all of them. With "Auto", "Auto review", "Bypass permissions", or "Full access", most actions don't ask you.
+- **The working folder is not a security sandbox at the operating system level.** Some commands may affect things outside it.
+- **On native Windows, Claude Code doesn't support its command sandbox.** Commands that are allowed run with your Windows account's permissions. Codex has its own sandbox, but it can't prevent every problem, and "Full access" turns it off.
+- We don't recommend granting full permissions in a project from a source you haven't checked. Start with a test folder or copies of your files, and back up important data first.
 
-## Risks when restoring files
+## Limits of restoring files
 
-- "Restore" and "Restore all" return files to how they were before the conversation started. **Changes you made yourself while the AIs were working may be undone too.**
-- Back up your files before you start, and avoid editing files the AIs are working on.
-- Not every change can be restored. Examples are files over 100 MB, excluded sensitive files, and changes outside the working folder.
+Restore helps you undo the AI's file changes. It isn't a backup, and it doesn't guarantee that everything can be recovered. Back up important files somewhere else before you start.
 
-## AIs make mistakes
+- **What it goes back to**: the moment before the AI first starts changing files in this conversation. Follow-up requests don't move that point.
+- **One file or all**: "Restore" handles one file. "Restore all" handles every file in the list that can be restored. Changed and deleted files get their earlier content back. Files the AI added are deleted directly and don't go to the Recycle Bin.
+- **Renamed files**: a rename counts as one deleted file and one added file. Restore both.
+- **Your own changes may be undone too.** This includes files you change or add while the AI is working, or after it finishes but before your next follow-up. Avoid editing the same folder at the same time.
+- **Files that are left as they are**: files you change after the AI finishes, if you don't ask it to continue, and files that another conversation has also changed.
+- **What can't be restored**: files that were already over 100 MB, excluded sensitive files, tool folders such as `.git` and `node_modules`, build output in code projects, changes outside the working folder, and actions that already took effect elsewhere. Files in use are skipped.
+- After restoring, you can't go back to how the files were just before.
 
-Two AIs checking each other can catch more, but it doesn't guarantee correct results. Both can be wrong. Check important content yourself, especially for legal, medical, financial, or safety matters.
+## AI and the data it sends
+
+When you use real AI, your instructions, attachments, and related data the AI needs for the task may be sent to its service provider, depending on how the AI service you chose works. Don't provide confidential information you aren't authorized to share, personal data, passwords, or keys.
+
+Conversations are saved on your computer, but that doesn't mean the AI runs on your computer. Simulation mode only produces sample content and sends nothing to an AI service. See "Privacy" for details.
+
+## AI makes mistakes
+
+Discussion, cross-review, and repeated fixes between AIs help reduce oversights, but they can't guarantee that a result is completely correct. Different AIs may make the same mistake or share a blind spot. Check important results yourself, especially for legal, medical, financial, or safety matters.
+
+"Both agents agree", "Agreed with reservations", and "Review passed" only mean that the checks set for the task were completed. They don't guarantee that the result is correct.
 
 ## Limits of this Beta
 
-- It has only been verified on 64-bit Windows 11.
+- It's made for 64-bit (x64) Windows 11 and has only been verified on a development computer. A fresh installation of Windows 11, Windows 10, and ARM computers haven't been verified.
 - The installer isn't digitally signed yet, so Windows may show a security warning. First make sure Neal Wang gave you the file directly. If you aren't sure, don't install it.
-- No updates are published during the Closed Beta. Neal Wang gives you new versions directly. After the public release, you can update with one click in Settings › Updates and about.
+- During the Closed Beta, the developer gives you new versions. After the public release, new versions will come through whichever update method is actually provided.
 - Simplified Chinese, Japanese, Korean, and Spanish haven't been reviewed by native speakers.
 - Features and screens may change. Some features may stop working for a while after the official AI programs update.
 
 ## Reporting problems and vulnerabilities
 
-During the Closed Beta, reply to the person who gave you this version. You don't need a GitHub account. The public issue page opens with the public release.
-
-Report security vulnerabilities privately in the same way. Don't make them public.
+During the Closed Beta, reply to the person who gave you this version. You don't need a GitHub account. Report security vulnerabilities privately in the same way. Don't make them public.
 
 - Include the version shown in Settings › Updates and about.
 - Describe the steps to reproduce it: what you did, what you expected, and what happened.
-- Remove passwords, keys, and private content first. Check your screenshots too.
+- Remove passwords, keys, and private content first. Check your screenshots too. You don't need to send complete private conversations or confidential documents.

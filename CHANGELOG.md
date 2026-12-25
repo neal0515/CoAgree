@@ -14,7 +14,7 @@ The first Closed Beta, for Windows 11.
 - See your usage and set limits
 - See your history and results offline, and continue safely after the network drops
 - Use the app and the installer in six languages, with light and dark themes
-- Update with one click inside the app, starting with the public release
+- Check for new versions inside the app
 - Read an illustrated guide in English or Traditional Chinese, or give the AI-ready guide to your own AI assistant
 
 **Known issues**
