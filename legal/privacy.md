@@ -1,0 +1,60 @@
+# Privacy
+
+> Windows Beta. Version 2026-12-25, in effect from December 25, 2026. Developer: Neal Wang (individual developer).
+
+**CoAgree has no servers, accounts, or trackers of its own, and doesn't automatically upload diagnostic data to the project maintainer.** When a task runs, content is sent to the AI provider you use, as described below.
+
+## Data stored on your computer
+
+- **Conversations with a working folder**: `.coagree` inside that folder. It holds your requests, conversations, plans, reviews, things you asked it to remember, and file copies used for restoring.
+- **Conversations without a folder**: records are in `%APPDATA%\CoAgree\unfiled`. Results and conversation documents are in Documents\CoAgree. You can change where results are saved in Settings.
+- **Settings, project list, review templates, and notifications**: `%APPDATA%\CoAgree`
+- **Diagnostic logs**: `%APPDATA%\CoAgree\logs`. Recognizable keys, email addresses, and your user folder name are masked when written, but the logs may still contain other information.
+- **Unsent text on the home page**: `%APPDATA%\CoAgree\draft.json`, removed once sent or cleared.
+- **Pasted images**: `%APPDATA%\CoAgree\attachments`. Unused images are removed the next time the app opens. Others are removed when the conversation is permanently deleted.
+- **A copy of the installer**: `%LOCALAPPDATA%\coagree-updater`
+- **Installation record**: the install location and the version of the terms you agreed to, in the Windows registry. Deleted when you remove CoAgree.
+
+Claude Code and Codex also keep their own conversation records on your computer. Those programs decide where and how.
+
+## Deleting your data
+
+Removing CoAgree only deletes the program, its shortcuts, and the installation record. Everything else is kept. To delete it all:
+
+- **First delete your conversations in CoAgree**: you can choose to delete the Claude Code and Codex records too. Only the ones CoAgree created for that conversation are affected. Conversations stay in "Recently deleted" for 30 days. To remove one immediately, choose "Delete permanently" there.
+- **Remove CoAgree**: Windows Settings › Apps.
+- **Delete the remaining folders**: `%APPDATA%\CoAgree`, `%LOCALAPPDATA%\coagree-updater`, and `.coagree` in each working folder. After you delete `.coagree`, files can no longer be restored.
+- **Delete results**: Documents\CoAgree or the location you chose. Keep any files you need first.
+
+## Data that leaves your computer
+
+- **AI providers**: when a task runs, Claude Code or Codex may send your request, related file content, and the conversation to the matching provider, Anthropic or OpenAI. It's handled under the terms of service and privacy policy that apply to you.
+- **Account status**: CoAgree uses these official programs to check your sign-in, available models, and usage. They may connect to their provider to do so.
+- **Installing for you**: with your consent, winget, which is part of Windows, downloads the official programs from their providers.
+- **Links you select**: opened in your default browser.
+- **Your extensions**: when you turn on "Use my skills, MCP and plugins", the official programs load what you installed yourself. These may send data to their own services, so make sure you trust them.
+
+## Update checks
+
+The current Windows Beta (0.2.0-beta.1) has no update source. It doesn't check for or download updates.
+
+Only a future version that is set up to use GitHub for updates would ask GitHub about new versions. You could turn this off in Settings, and GitHub would receive your IP address. This paragraph doesn't apply to the current version.
+
+## When you contact us
+
+- What you post on the GitHub issue page, including attachments and your GitHub username, is **public**. Anyone can see it. GitHub's own privacy policy also applies.
+- When you report a security vulnerability privately, only you and Neal Wang can see it.
+- This information is used to understand, reproduce, and fix the problem, and to reply to you.
+- There is currently no fixed retention period, and nothing is deleted automatically.
+- You can edit what you posted. To have it deleted, ask in that issue, and Neal Wang will handle it manually. Others may already have seen or saved it while it was public.
+- Remove passwords, keys, and private content before you send anything.
+
+## What CoAgree doesn't do
+
+- It doesn't read, store, or send your passwords, cookies, or sign-in credentials.
+- By default it doesn't give AIs sensitive files such as `.env` or keys. This is based on file names and can't recognize every secret.
+- It doesn't provide, download, or collect your extensions or their credentials.
+
+## Interface language
+
+CoAgree reads the system display language on this computer only to choose the interface text. It doesn't send this setting or use it to infer your region, nationality, or eligibility for AI services.

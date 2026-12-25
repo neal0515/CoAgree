@@ -1,0 +1,24 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Don't post API keys, tokens, private conversations, or personal files. Check your screenshots too.
+        You can write in any language.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Tell us what you did and what you saw.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: CoAgree version (optional)
+      description: You can find it in Settings › Updates and about.
+  - type: textarea
+    id: details
+    attributes:
+      label: Error message or screenshot (optional)
