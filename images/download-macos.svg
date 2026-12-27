@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="52" viewBox="0 0 246 52" role="img" aria-label="macOS: Coming Soon">
+  <title>macOS: Coming Soon</title>
+  <rect x="1" y="1" width="244" height="50" rx="13" fill="#EAF2F6" stroke="#5A707A" stroke-width="1.5"/>
+  <circle cx="34" cy="26" r="10" fill="none" stroke="#41565F" stroke-width="2.2"/>
+  <path d="M34 20v6.5l4.5 2.5" fill="none" stroke="#41565F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, PingFang TC, Microsoft JhengHei UI, Noto Sans TC, sans-serif" fill="#24363E"><text x="58" y="25" font-size="16" font-weight="600">Coming Soon</text><text x="58" y="41" font-size="11.5" fill="#41565F">macOS · Closed Beta</text></g>
+</svg>

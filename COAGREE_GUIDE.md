@@ -2,8 +2,8 @@
 
 **Let AI discuss, divide the work, and review the results.**
 
-- Applies to: CoAgree 0.2.0-beta.2, Windows Public Beta
-- Last updated: December 27, 2026
+- Applies to: CoAgree 0.2.0-beta.3, Windows Open Beta
+- Last updated: December 28, 2026
 - Made for: anyone who wants to read it, or upload it to an AI assistant and ask questions
 
 This single file covers everything you need to use CoAgree. It has no pictures and needs no other document.
@@ -87,7 +87,7 @@ There is no CoAgree account. If you're already signed in to Claude Code or Codex
 | Item | Requirement |
 |---|---|
 | Windows | Windows 11, 64-bit (x64). Other versions of Windows and ARM-based PCs haven't been tested. |
-| macOS | Not available. A macOS version is in development. |
+| macOS | Not available for download yet. macOS is currently in closed beta, with an open beta release planned soon. |
 | Internet | Needed while the AIs are working, and to sign in to Claude Code or Codex if you haven't yet |
 | Administrator rights | Not needed to install CoAgree. Windows may ask for permission when Claude Code or Codex is installed. |
 | AI account | At least one: a Claude account that can use Claude Code, or a ChatGPT account that can use Codex |
@@ -105,7 +105,7 @@ There is no CoAgree account. If you're already signed in to Claude Code or Codex
 
 ### Download
 
-Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.2.zip` with five files:
+Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.3.zip` with five files:
 
 | File | What it is |
 |---|---|
@@ -226,7 +226,7 @@ From top to bottom:
 1. The request box. Use **Add** to attach files or paste text. You can also drop files or paste a screenshot.
 2. **Try an example**, with sample requests.
 3. **Working folder**, where the AIs read and change files. **No folder** is fine when you only need text.
-4. **How to collaborate**, with four modes. CoAgree may choose one from your request and shows **Chosen from your request**. You can always change it.
+4. **How to collaborate**, with four modes. CoAgree may choose one from your request. It shows **Chosen from your request** and a short reason. You can always change it.
 5. **Next**, which opens **Collaboration setup**.
 
 What you typed is kept if you leave the page or close the app.
@@ -238,6 +238,7 @@ This page appears before a task starts. You can leave everything as it is and se
 | Section | What you decide |
 |---|---|
 | **AI roles** | Which AI and model takes each role. **Swap roles** exchanges the two AIs. |
+| **After they agree** | Only for Consensus. Who carries out the agreed plan: **Same two AIs**, or **Pipeline**. |
 | **Review items** | What must be true before the task is complete. If you leave it empty, the AIs set the items from your request. |
 | **What will happen** | A summary of what the AIs may read, change, run, and send |
 | **Permissions** | When the AIs must ask you first. Not shown for Plan only. |
@@ -296,7 +297,7 @@ You choose the mode on the home page under **How to collaborate**.
 |---|---|---|---|
 | **Plan only** | Both AIs agree on a plan or text | No | No, but nothing is carried out |
 | **Do it now** | One AI does the work, the other checks it | Yes, right away | There is no separate plan |
-| **Consensus** | Both AIs agree on a plan first, then do the work and check it | Yes, after both agree | No. Work starts by itself once the AIs agree. |
+| **Consensus** | Both AIs agree on a plan first. Then they do the work and check it, or hand the plan to Pipeline. | Yes, after both agree | No. Work starts by itself once the AIs agree. |
 | **Pipeline** | Separate roles plan, do, and review | Yes, after the plan is approved | Yes by default. You can turn this off. |
 
 In every mode except Plan only, the AIs may still stop to ask before a risky action. See [Permissions](#permissions).
@@ -307,9 +308,17 @@ In every mode except Plan only, the AIs may still stop to ask before a risky act
 - The task is small and clear: **Do it now**
 - The task is large, or a wrong direction would cost a lot of time: **Consensus**
 - You want to approve the plan yourself, or choose who does each stage: **Pipeline**
+- You already have a finished plan: **Pipeline**. See [Use your own plan](#use-your-own-plan).
+- The direction needs discussion and many steps follow: **Consensus**, with **Pipeline** under **After they agree**
 - You aren't sure: start with **Plan only**. If you like the plan, select **Execute this plan** afterward.
 
-Choosing a mode automatically only understands requests in Chinese and English. In other languages, choose it yourself.
+#### How CoAgree suggests a mode
+
+1. CoAgree first uses simple rules on your computer. This uses no AI. The rules understand Chinese and English.
+2. If the rules can't tell, you can answer **What would you like to get?**, choose a mode yourself, or select **Next**. With **Next**, CoAgree asks a light model of an AI you're signed in to, once. Only the text of your request is sent, not your files. Select **Skip** if you don't want to wait.
+3. The suggestion appears with its reason. To use another mode, choose it on the home page. If an AI made the suggestion, the reason is on the next page, and **Change** takes you back. After you choose, CoAgree doesn't change it.
+
+If no light model is available, you're offline, or your allowance is low, CoAgree doesn't ask and keeps the mode shown. A suggestion can be wrong. Your choice always counts.
 
 ### Plan only
 
@@ -350,10 +359,11 @@ Choosing a mode automatically only understands requests in Chinese and English. 
 - **Purpose:** agree on the direction first, then do the work.
 - **Problem it solves:** on a larger task, a wrong start means doing it all over again.
 - **What happens:** both AIs plan as in Plan only. When both accept the plan, it's locked, and the work starts by itself. The result is then checked and fixed as in Do it now.
+- **Who does the work:** under **After they agree**, keep **Same two AIs**, or choose **Pipeline**. See [Consensus, then Pipeline](#consensus-then-pipeline).
 - **Good for:** reports from several sources, new tools, changes that affect many files.
 - **Not good for:** tiny tasks. It takes more time and allowance.
 - **Changes files:** yes, but only after both AIs accept the plan.
-- **Your approval:** you aren't asked to approve the plan. If you want that, use Pipeline.
+- **Your approval:** you aren't asked to approve the plan. If you want that, choose the Pipeline mode, or start with Plan only.
 - **Example:**
   1. Choose the folder with your material.
   2. Type: "Use these files to write a three-page report. Start with the conclusions, then the evidence, and end with what's uncertain."
@@ -374,6 +384,23 @@ Choosing a mode automatically only understands requests in Chinese and English. 
 - **Example:** see [Pipeline, a complete example](#a-complete-example).
 - **Difference:** it ends with **Review passed**, not with an agreement between two AIs.
 
+### Consensus, then Pipeline
+
+Two AIs agree on the plan, then a Planner, an Executor, and a Reviewer carry it out. It stays one conversation, and you don't copy anything.
+
+There are two ways to start it:
+
+- **From the beginning:** choose **Consensus**, select **Next**, and under **After they agree** choose **Pipeline**. Set the AI and model for each role.
+- **After Plan only:** open the finished conversation and select **Execute this plan**. Under **How to carry it out**, choose **Pipeline**, then **Start collaborating**. Nothing starts until you select it.
+
+What to expect:
+
+- The agreed plan is kept word for word. The Planner only splits it into steps.
+- You aren't asked to approve the plan again, because both AIs accepted it and you chose this way of working.
+- If a role finds that the plan can't be carried out, it goes back to the two AIs, with the reason. After they agree again, the work continues.
+- If you add an instruction during the work, the plan changes. You're then asked to approve the new version.
+- It ends with **Review passed**.
+
 ---
 
 ## 6. AI roles and model configuration
@@ -383,8 +410,9 @@ Choosing a mode automatically only understands requests in Chinese and English. 
 | Role | Used in | What it does |
 |---|---|---|
 | **Lead** | Plan only, Do it now, Consensus | Writes the plan or does the work, and fixes it |
+| **Plan lead** and **Plan reviewer** | Consensus, then Pipeline | Agree on the plan. They don't change files. |
 | **Reviewer** | All modes | Checks independently, raises issues, and suggests improvements |
-| **Planner** | Pipeline | Understands the request and sets the plan and direction |
+| **Planner** | Pipeline | Understands the request and sets the plan and direction. With an agreed plan, it only splits the plan into steps. |
 | **Executor** | Pipeline | Carries out the plan and makes the fixes |
 
 In the discussion you may also see **Reviser**. It marks the step in which the Executor fixes what the review found.
@@ -495,7 +523,7 @@ Review items are the conditions a result must meet. Good items are specific.
 
 Only required items can block completion. To reuse your items, select **Save as template…**.
 
-To have existing text checked instead of writing something new, attach it, set it to **To be revised**, and under **Where to start** choose **Review existing content**. If you chose a folder, you can also choose **Review what is in the folder**.
+To have existing text checked instead of writing something new, attach it, set it to **Plan or content to revise**, and under **Where to start** choose **Review existing content**. If you chose a folder, you can also choose **Review what is in the folder**.
 
 ---
 
@@ -531,6 +559,16 @@ If the reviewer says "passed" but a required check failed, the task isn't comple
    - **Approve and start** begins the work.
    - **Edit plan** lets you change the text. Your version is used as it is.
    - **Send back** returns it to the Planner with your reason.
+
+### Use your own plan
+
+You don't need a discussion first.
+
+1. On the home page, select **Add**, then **Paste a plan or content to revise…**. You can also add a Markdown or text file and set it to **Plan or content to revise**.
+2. In the request box, say what to do with it, such as "Carry out this plan".
+3. Choose the Working folder, select **Pipeline**, then **Next** and **Start collaborating**.
+
+If your plan can be carried out as it is, the Planner keeps your text and only splits it into steps. If something important is missing, it completes the plan and says why. Either way, you approve it before files change, unless you turned that off.
 
 ### When a review doesn't pass
 
@@ -596,9 +634,9 @@ You can change the location for conversations without a folder in Settings › P
 
 ### Add files to a request
 
-- Select **Add**, then **Choose files…** or **Paste content to revise…**. You can also drop files or paste a screenshot.
+- Select **Add**, then **Choose files…** or **Paste a plan or content to revise…**. You can also drop files or paste a screenshot.
 - You can add up to 50 files. A folder can't be added as a file. Choose it as the Working folder instead.
-- For Markdown, text, JSON, and YAML files, choose how to use each one: **For reference** or **To be revised**.
+- For Markdown, text, JSON, and YAML files, choose how to use each one: **For reference** or **Plan or content to revise**.
 
 ### Permissions
 
@@ -690,7 +728,7 @@ There's no separate Cancel button for a running task. Use **Stop**. To undo file
 
 While the AIs work, type in the box at the bottom and select **Send**. The instruction applies at the next safe point. After the task is finished, use the same box to ask for a further change. The conversation continues with the same files and history.
 
-After Plan only, select **Execute this plan** to have the plan carried out. CoAgree shows what will happen before it starts.
+After Plan only, select **Execute this plan** to have the plan carried out. Choose **Same two AIs** or **Pipeline**. CoAgree shows what will happen before it starts.
 
 ### Close the window or restart
 
@@ -825,7 +863,7 @@ All examples are made up. Change them to fit your task.
 - **Mode:** Plan only
 - **Roles:** a strong model as Reviewer
 - **Steps:**
-  1. Attach the proposal. If it's a Markdown or text file, set it to **To be revised**.
+  1. Attach the proposal. If it's a Markdown or text file, set it to **Plan or content to revise**.
   2. Request: "Read this as a manager with a tight budget. Find what doesn't make sense, what lacks evidence, and what people will question. Suggest improvements."
   3. Review items: "Every problem names the section it's in" and "Facts and suggestions are kept apart".
   4. Start.
@@ -1070,7 +1108,7 @@ Open an issue at `github.com/neal0515/CoAgree/issues`. You need a free GitHub ac
 
 | Data | Where it goes |
 |---|---|
-| Your instructions, attachments, and related data the AI needs | They may be sent to the AI's provider, Anthropic or OpenAI, while a task runs. The provider's policies and your account settings decide how long data is kept and whether it's used to improve models. |
+| Your instructions, attachments, and related data the AI needs | They may be sent to the AI's provider, Anthropic or OpenAI, while a task runs. If CoAgree asks an AI to suggest a mode, the text of your request is sent before the task starts. The provider's policies and your account settings decide how long data is kept and whether it's used to improve models. |
 | Conversations with a folder | Stored on your PC, in `.coagree` inside that folder |
 | Conversations without a folder | Stored on your PC, in `%APPDATA%\CoAgree`. Results are in `Documents\CoAgree`. |
 | Settings, notifications, and logs | Stored on your PC, in `%APPDATA%\CoAgree` |
@@ -1139,7 +1177,7 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 ### Known limits
 
 - The installer isn't digitally signed, so Windows may show a warning.
-- Updating inside the app hasn't been tested with a public release yet.
+- Updating inside the app has been tested with a public release on only one Windows 11 PC.
 - Claude Code has no command sandbox on native Windows.
 - Restore isn't a backup. Some changes can't be restored, and restoring may also undo your own changes.
 - Neither Claude Code nor Codex can pause in the middle of a reply. **Pause** waits for the current step.
@@ -1161,8 +1199,8 @@ These aren't in the app. Plans can change, and there are no dates.
 
 | Item | Status |
 |---|---|
-| CoAgree for Windows | Public Beta. This is the only platform available now. |
-| CoAgree for macOS | In development |
+| CoAgree for Windows | Open Beta. This is the only platform available for download now. |
+| CoAgree for macOS | Closed Beta. An open beta release is planned soon. |
 | Gemini CLI as another AI provider | Planned. It can't be selected in this version. |
 | More AI providers | Planned |
 

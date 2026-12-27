@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.2.0-beta.3 (December 28, 2026)
+
+Open Beta for Windows 11. macOS is currently in closed beta, with an open beta release planned soon.
+
+**Agree first, then divide the work**
+
+- Consensus can hand the agreed plan to Pipeline in the same conversation. The plan is kept word for word, and nothing needs to be copied.
+- After Plan only, choose whether the same two AIs or Pipeline carries out the plan.
+- Pipeline can start from your own plan. A complete plan is used as it is and split into steps.
+
+**A suggested way to work**
+
+- CoAgree suggests a mode and says why. You can always choose another one.
+- If its rules can't tell, selecting **Next** asks a light model of your AI once. Only the text of your request is sent. You can skip it.
+
+**Fixes**
+
+- In a small window, notices could cover the **Next** button.
+- Dialogs with a text box weren't ready to type in when they opened, and the one for pasting a plan wasn't centered.
+- After Plan only, when the same two AIs carried out the plan, they could treat it as out of scope and remove the result.
+- What's new in an update keeps its headings and lists.
+- Updates after this one show the installation progress, then reopen the app.
+- The output of a Claude Code background session was unreadable.
+- Reading a file with a name such as `press-release.md` could ask for confirmation as if it were publishing something.
+- In Pipeline, the title briefly said the first review was a repeat review.
+- A finished task could stop and ask you to confirm how the work was done, which nobody can check afterwards. The AIs now only set conditions that the result can show.
+
+**Known issues**
+
+- The installer isn't digitally signed, so Windows may show a warning.
+- When you update from 0.2.0-beta.2 or earlier, the app closes and reopens without showing installation progress. Later updates show it.
+
 ## 0.2.0-beta.2 (December 27, 2026)
 
 **MCP servers: more control, less context**
