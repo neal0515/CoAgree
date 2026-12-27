@@ -1,6 +1,6 @@
 # Privacy
 
-> Windows Beta. Version 2026-12-26, in effect from December 26, 2026. Developer: Neal Wang (individual developer).
+> Windows Beta. Version 2026-12-27, in effect from December 27, 2026. Developer: Neal Wang (individual developer).
 
 **CoAgree has no servers, accounts, telemetry, or usage analytics of its own, and doesn't automatically upload diagnostic data or error reports to the developer.** Conversations are saved on your computer, but real AI runs in the provider's cloud, so data is sent when a task runs, as described below.
 
@@ -37,6 +37,7 @@ Removing CoAgree only deletes the program, its shortcuts, and the installation r
 - **AI using the network**: when you allow commands or web lookups to use the network, the AI may connect to other websites and services.
 - **Links you select**: opened in your default browser.
 - **Your extensions**: off by default. When you turn on "Use my skills, MCP and plugins", the official programs load what you installed yourself and its settings, which may include hooks. These may run commands or send data to their own services, so make sure you trust them.
+- **MCP results**: CoAgree saves what the MCP tools you chose returned in the conversation record, and gives it to the AI that reviews the work, which may come from another company. Secrets that CoAgree recognizes are hidden and long results are shortened, but not every kind of private data can be recognized.
 
 Simulation mode only produces sample content on your computer. It doesn't send your request or files to an AI service, and it doesn't check your AI accounts automatically. Update checks still take place.
 

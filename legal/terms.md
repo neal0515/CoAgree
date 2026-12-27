@@ -1,6 +1,6 @@
 # Terms of use
 
-> Windows Beta. Terms version 2026-12-26, effective December 26, 2026. Developer: Neal Wang (individual developer).
+> Windows Beta. Terms version 2026-12-27, effective December 27, 2026. Developer: Neal Wang (individual developer).
 
 ## 1. Software license
 

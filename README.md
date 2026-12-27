@@ -15,7 +15,7 @@
 
 <p>
   <a href="#what-you-need"><img src="images/badge-windows.svg" height="20" alt="Windows 11, 64-bit" /></a>
-  <a href="https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.1"><img src="https://img.shields.io/github/v/release/neal0515/CoAgree?include_prereleases&label=beta&style=flat&labelColor=EAF2F6&color=C2552B" height="20" alt="Latest beta version" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.2"><img src="https://img.shields.io/github/v/release/neal0515/CoAgree?include_prereleases&label=beta&style=flat&labelColor=EAF2F6&color=C2552B" height="20" alt="Latest beta version" /></a>
   <a href="#license"><img src="images/badge-free.svg" height="20" alt="Free to use" /></a>
   <a href="#status"><img src="images/badge-macos.svg" height="20" alt="macOS version in development" /></a>
   <a href="https://github.com/neal0515/CoAgree/releases"><img src="https://img.shields.io/github/downloads/neal0515/CoAgree/total?label=downloads&style=flat&labelColor=EAF2F6&color=336B7B" height="20" alt="Downloads of all releases" /></a>
@@ -23,7 +23,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.1/CoAgree-Windows-v0.2.0-beta.1.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.2/CoAgree-Windows-v0.2.0-beta.2.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a>
   <br />
   <sub>You don't need a GitHub account.</sub>
 </p>
@@ -49,18 +49,20 @@
 
 <br />
 
-CoAgree puts Claude Code and Codex on the same task, and you don't need a terminal. The video shows a real task from start to finish, and when to use each of the four ways to work. If the AIs can't settle something, they stop and ask you.
+CoAgree puts Claude Code and Codex on the same task. These are the AI agents from the makers of Claude and ChatGPT, and they can work with the files on your PC. You don't need a terminal. The video shows a real task from start to finish, and when to use each of the four ways to work. If the AIs can't settle something, they stop and ask you.
 
 Prefer reading? The [user guide](docs/CoAgree-User-Guide-EN.pdf) walks you through it with pictures.
 
 ## Get started
 
-1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.1/CoAgree-Windows-v0.2.0-beta.1.zip)** and extract the ZIP. You don't need a GitHub account.
+1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.2/CoAgree-Windows-v0.2.0-beta.2.zip)** and extract the ZIP. You don't need a GitHub account.
 2. **Run `CoAgree-Setup.exe`** and follow the steps.
-3. **Open CoAgree and connect your AI.** The app checks for Claude Code and Codex. If one is missing, select **Install**, then **Sign in** on its official page.
+3. **Open CoAgree.** It looks for Claude Code and Codex on your PC.
+   - **Already signed in to one of them?** It shows **Ready**. You don't need to sign in again, and there is no CoAgree account.
+   - **Not set up yet?** Select **Install** or **Sign in** next to it. You sign in on the official page of Claude or ChatGPT, not to CoAgree.
 4. **Start your first task**, as shown in the [video](https://youtu.be/vHyoDLWhTA4).
 
-The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.1).
+The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.2).
 
 ### What's in the ZIP
 
@@ -76,7 +78,7 @@ The installer isn't digitally signed yet, so Windows may show a warning. Continu
 
 - An internet connection while the AIs are working
 - A 64-bit (x64) PC with Windows 11. Other versions of Windows haven't been tested.
-- A Claude account that can use Claude Code, a ChatGPT account that can use Codex, or both. With one account, two models from the same company can work together.
+- A Claude account that can use Claude Code (a paid Claude plan or an API account), a ChatGPT account that can use Codex, or both. With one account, two models from the same company can work together.
 
 **CoAgree is free. The AI services are not part of it.** It doesn't include a Claude or ChatGPT subscription, model allowance, or API access. Those services have their own plans, usage limits, and account rules, and automatic discussion and repeated reviews can increase your usage. CoAgree doesn't switch you to a paid API on its own, but your sign-in method and account settings can still lead to charges from the provider.
 
@@ -116,6 +118,7 @@ No need to memorize the manual. Just ask.
 - Several conversations at a time, queued when the limit is reached
 - Usage display, limits for tokens and AI calls, and optional automatic resume after a reset
 - Offline access to history, results, settings, and simulation. If the connection drops, work is saved and can continue later
+- Your own MCP servers, chosen one by one for each conversation
 - Update checks in the app. New versions are published on this page
 - Light and dark themes
 - An interface in [six languages](#supported-languages)
@@ -123,7 +126,8 @@ No need to memorize the manual. Just ask.
 **Known limits**
 
 - The installer isn't signed.
-- Updating inside the app hasn't been tested with a public release yet. If it doesn't work, download the new version here and install it over the old one.
+- If an update inside the app doesn't work, download the new version here and install it over the old one. Your conversations are kept.
+- MCP servers run outside the sandbox. CoAgree loads only the ones you choose, but doesn't isolate them.
 - Installation hasn't been tested on a clean Windows 11 PC yet, or on ARM-based PCs.
 - Choosing a way to work automatically only understands Chinese and English.
 
@@ -161,7 +165,7 @@ CoAgree follows your system language. You can also choose one yourself in **Sett
 
 - **Your data stays on your PC, except what the AIs need.** CoAgree has no server and doesn't upload diagnostic data automatically. During a task, Claude Code or Codex may send your request, related files, and the conversation to Anthropic or OpenAI.
 - **Your sign-in stays with the official programs.** CoAgree doesn't read passwords, cookies, or tokens.
-- **You control what the AIs may do.** By default, CoAgree asks before riskier actions.
+- **You control what the AIs may do.** By default, CoAgree asks before actions it recognizes as risky, but it can't recognize all of them. Ordinary commands, such as tests, run without asking. **Plan only** never changes your files.
 - **Claude Code has no command sandbox on native Windows.** A command you allow can affect things outside the working folder. Don't use CoAgree on projects you don't trust.
 - **Restore isn't a backup.** Some changes can't be restored, and restoring may also undo your own edits. Keep a backup.
 

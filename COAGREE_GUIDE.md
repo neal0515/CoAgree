@@ -2,8 +2,8 @@
 
 **Let AI discuss, divide the work, and review the results.**
 
-- Applies to: CoAgree 0.2.0-beta.1, Windows Public Beta
-- Last updated: December 26, 2026
+- Applies to: CoAgree 0.2.0-beta.2, Windows Public Beta
+- Last updated: December 27, 2026
 - Made for: anyone who wants to read it, or upload it to an AI assistant and ask questions
 
 This single file covers everything you need to use CoAgree. It has no pictures and needs no other document.
@@ -54,7 +54,9 @@ An AI assistant can still get things wrong. If its answer doesn't match your scr
 
 CoAgree is a free desktop app for Windows. You describe what you want to get done. Two or three AI roles then discuss the request, divide the work, and review the result. Work that doesn't pass is fixed and checked again. If the AIs can't settle something, they stop and ask you.
 
-CoAgree doesn't contain an AI of its own. It runs the official Claude Code and Codex programs on your PC and uses your own Claude or ChatGPT account.
+CoAgree doesn't contain an AI of its own. It runs the official Claude Code and Codex programs on your PC and uses your own Claude or ChatGPT account. Claude Code and Codex are AI agents: unlike a chat website, they can read and change files on your PC. Both can also help with everyday documents, not only with code.
+
+There is no CoAgree account. If you're already signed in to Claude Code or Codex on this PC, CoAgree uses that sign-in, and you don't sign in again.
 
 ### Problems it helps with
 
@@ -86,12 +88,12 @@ CoAgree doesn't contain an AI of its own. It runs the official Claude Code and C
 |---|---|
 | Windows | Windows 11, 64-bit (x64). Other versions of Windows and ARM-based PCs haven't been tested. |
 | macOS | Not available. A macOS version is in development. |
-| Internet | Needed while the AIs are working, and to sign in |
+| Internet | Needed while the AIs are working, and to sign in to Claude Code or Codex if you haven't yet |
 | Administrator rights | Not needed to install CoAgree. Windows may ask for permission when Claude Code or Codex is installed. |
 | AI account | At least one: a Claude account that can use Claude Code, or a ChatGPT account that can use Codex |
 | AI programs | Claude Code, Codex, or both. CoAgree can install them for you. |
 
-**What it costs.** CoAgree is free. Anthropic and OpenAI have their own plans, prices, and usage limits, and may charge you. CoAgree never switches you to a paid API. If you signed in to Claude Code or Codex in a way that may be billed per use, CoAgree warns you before it starts.
+**What it costs.** CoAgree is free. Anthropic and OpenAI have their own plans, prices, and usage limits, and may charge you. CoAgree doesn't switch you to a paid API on its own. If it detects that your sign-in may be billed per use, it asks before it starts, but it can't detect every charge.
 
 **One account or two?** One is enough. You can use two models from the same company, or even the same model in two separate sessions. Two companies give you a more independent reviewer.
 
@@ -103,7 +105,7 @@ CoAgree doesn't contain an AI of its own. It runs the official Claude Code and C
 
 ### Download
 
-Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.1.zip` with five files:
+Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.2.zip` with five files:
 
 | File | What it is |
 |---|---|
@@ -141,23 +143,25 @@ Get-FileHash .\CoAgree-Setup.exe -Algorithm SHA256
 
 ### First launch
 
-The **Welcome** page checks your PC for Claude Code and Codex. Each one shows a status:
+The **Welcome** page checks your PC for Claude Code and Codex. If you already use one of them on this PC and are signed in, it shows **Ready**. There's nothing to connect and no second sign-in.
+
+Each one shows a status:
 
 | Status | What it means | What to do |
 |---|---|---|
 | **Checking** | CoAgree is still looking | Wait a moment |
-| **Ready** | It can be used | Nothing |
+| **Ready** | It's installed and signed in | Nothing. You don't need to sign in again |
 | **Not installed** | The program wasn't found | Select **Install** |
-| **Not signed in** | The program is there, but you haven't signed in | Select **Sign in** |
+| **Not signed in** | The program is there, but it isn't signed in on this PC. Signing in to the Claude or ChatGPT website doesn't count | Select **Sign in** |
 | **Incompatible version** | The program is too old or doesn't fit | Update it, then select **Check again** |
 | **Limit reached** | You've used up the allowance for now | Wait for the reset, or use the other AI |
 | **Offline** | The program is installed, but its service can't be reached | Check your connection |
 | **Could not check** | Something went wrong while checking | Select **Check again** |
 
-To finish the setup:
+If one of them already shows **Ready**, go to step 3. Otherwise:
 
 1. If an AI you want to use shows **Not installed**, select **Install**. CoAgree shows what will be installed and who publishes it. If you agree, select **Agree and install**. This uses Windows Package Manager (winget), which is part of Windows. If that isn't possible, select **View official install guide** and follow the steps there.
-2. If it shows **Not signed in**, select **Sign in**. The official page opens in your browser. Sign in there. CoAgree never sees your password.
+2. If it shows **Not signed in**, select **Sign in**. The official page of Claude or ChatGPT opens in your browser. Sign in there. This signs in Claude Code or Codex, not CoAgree, and CoAgree never sees your password.
 3. When at least one AI shows **Ready**, select **Get started**.
 
 You can also select **Set up later** and look around first. You'll find the same options in Settings › AI connections.
@@ -179,7 +183,7 @@ CoAgree checks for a new version at startup and every 6 hours. It asks the offic
 2. Select **Settings**. It opens **Updates and about** and shows what's new.
 3. Select **Update and restart**. CoAgree downloads the update, checks that the file is complete and unchanged, installs it, and opens again.
 
-Updating inside the app hasn't been tested with a public release yet. If it doesn't work, download the new version from the official page, close CoAgree, and run the new installer over the old version.
+If an update inside the app doesn't work, download the new version from the official page, close CoAgree, and run the new installer over the old version.
 
 Your conversations and settings are kept. If a conversation is running, CoAgree asks first, then pauses and saves it. You can continue it after the restart.
 
@@ -733,12 +737,19 @@ CoAgree doesn't come with any skills, MCP servers, or plugins. It can use the on
 
 1. In the setup, turn on **Use my skills, MCP and plugins**.
 2. Only do this for folders you trust. It also loads the settings that belong to the project.
-3. MCP servers don't start during planning or review.
-4. Actions that your own settings already allow won't ask again.
+3. Choose the MCP servers you want for each AI that may change files. None are selected at first. The list shows where each one comes from and what it runs or connects to. Servers you leave unchecked don't load, including services connected to your Claude or ChatGPT account and servers that come with the project.
+4. MCP servers don't start during planning or review.
+5. Actions that your own settings already allow won't ask again.
+
+Your choices apply only to that conversation. To review or revoke them, open that AI's settings in the conversation. Changes take effect from the next round. If a server's settings change later, CoAgree shows you the new command and asks again before loading it. Conversations from earlier versions load no MCP servers until you choose them.
+
+MCP servers run with your computer account's permissions. The Claude Code and Codex sandboxes don't limit them, and CoAgree doesn't isolate them. They may access files outside the working folder, system resources, and the network. CoAgree tells you this before you choose and each time it asks. Codex may not ask before using a tool that describes itself as read-only.
+
+The reviewer can't use MCP. Instead, CoAgree records what each MCP tool actually returned and gives it to the reviewer, so it can check the sources. That AI may be from another company. Secrets and personal data that CoAgree recognizes, such as email addresses and phone numbers, are hidden. Names and postal addresses can't be recognized. Long results are shortened. Even so, don't use servers whose results you wouldn't want to share with both AIs.
 
 To manage them, go to Settings › AI connections, select **Manage** next to an AI, and look under **MCP servers** or **Plugins**. There you can add, authorize, or remove a server, and find, install, or remove a plugin. These changes affect the official program itself, so they also apply when you use it outside CoAgree. CoAgree tells you this before it makes a change.
 
-Your extensions may send data to their own services. CoAgree can't check them.
+CoAgree can't check what your extensions do with your data, so use only the ones you trust.
 
 ### Web search
 
@@ -1070,7 +1081,7 @@ CoAgree has no servers, accounts, or telemetry of its own, and doesn't automatic
 
 ### Sign-in
 
-You sign in on the official pages. Claude Code and Codex keep the sign-in. CoAgree doesn't read, store, or send your passwords, cookies, or tokens.
+CoAgree has no account of its own. It uses the sign-in that Claude Code and Codex already have on your PC. If you still need to sign in, you do it on the official pages, and Claude Code and Codex keep the sign-in. CoAgree doesn't read, store, or send your passwords, cookies, or tokens.
 
 ### File safety
 
@@ -1134,7 +1145,6 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 - Neither Claude Code nor Codex can pause in the middle of a reply. **Pause** waits for the current step.
 - Choosing a mode automatically only understands Chinese and English.
 - Codex starts slowly on Windows if the project contains a `.agents/skills` folder.
-- In one earlier test, Pipeline stopped after three replies in a row couldn't be used. It hasn't happened again.
 - An update of Claude Code or Codex can stop some features from working for a while.
 
 ### Not tested
@@ -1168,11 +1178,14 @@ Yes. All features are free. The AI companies may charge for their own services.
 **Do I need both Claude and ChatGPT?**
 No. One account that can use Claude Code or Codex is enough.
 
+**Do I have to sign in again, or create a CoAgree account?**
+No. If Claude Code or Codex is already signed in on this PC, CoAgree uses it as it is. There is no CoAgree account. You only sign in if the Welcome page shows **Not signed in**.
+
 **Can I use a free ChatGPT or Claude account?**
 That depends on whether the account can use Codex or Claude Code. The AI company decides this and may change it. Check its website.
 
 **Can I use my API key?**
-CoAgree has no field for API keys and never asks for one. It uses the sign-in of Claude Code and Codex. If that sign-in may be billed per use, CoAgree warns you. It can't detect every charge, such as extra usage turned on in your account.
+CoAgree has no field for API keys and never asks for one. It uses the sign-in of Claude Code and Codex. If it detects that this sign-in may be billed per use, it warns you. It can't detect every charge, such as extra usage turned on in your account.
 
 **Does agreement mean that the result is correct?**
 No. It means that both AIs accepted the same version and the required items passed. Check important content yourself, especially for legal, medical, financial, or safety matters.

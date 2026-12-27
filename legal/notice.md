@@ -1,6 +1,6 @@
 # Good to know
 
-> Windows Beta. Version 2026-12-26, in effect from December 26, 2026. Developer: Neal Wang (individual developer).
+> Windows Beta. Version 2026-12-27, in effect from December 27, 2026. Developer: Neal Wang (individual developer).
 
 ## What CoAgree is
 
@@ -26,6 +26,7 @@ CoAgree is a free desktop app that lets AI discuss, divide the work, and review 
 - CoAgree asks before it runs commands it knows are high-risk, but it can't recognize all of them. With "Auto", "Auto review", "Bypass permissions", or "Full access", most actions don't ask you.
 - **The working folder is not a security sandbox at the operating system level.** Some commands may affect things outside it.
 - **On native Windows, Claude Code doesn't support its command sandbox.** Commands that are allowed run with your Windows account's permissions. Codex has its own sandbox, but it can't prevent every problem, and "Full access" turns it off.
+- **MCP servers run outside the sandbox and the working folder, even with Codex.** None load unless you choose them one by one. They may access other files or outside services, so choose only the ones you trust.
 - We don't recommend granting full permissions in a project from a source you haven't checked. Start with a test folder or copies of your files, and back up important data first.
 
 ## Limits of restoring files
