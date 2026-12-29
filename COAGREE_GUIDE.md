@@ -2,7 +2,7 @@
 
 **Let AI discuss, divide the work, and review the results.**
 
-- Applies to: CoAgree 0.2.0-beta.4, Windows Open Beta
+- Applies to: CoAgree 0.2.0-beta.5, Windows Open Beta
 - Last updated: December 29, 2026
 - Made for: anyone who wants to read it, or upload it to an AI assistant and ask questions
 
@@ -105,7 +105,7 @@ There is no CoAgree account. If you're already signed in to Claude Code or Codex
 
 ### Download
 
-Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.4.zip` with five files:
+Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.5.zip` with five files:
 
 | File | What it is |
 |---|---|
@@ -217,13 +217,24 @@ CoAgree has a sidebar on the left and a main area on the right. There are three 
 | **Usage** | Your allowance with each AI company, at the bottom | |
 | **Notifications** | Finished, paused, and blocked conversations, at the bottom | |
 
-Ctrl+B hides or shows the sidebar. Ctrl+Enter continues to the next step or starts the task.
+Ctrl+B hides or shows the sidebar. Ctrl+Enter continues to the next step or starts the task. Ctrl+/ shows every shortcut.
+
+Some keys match the Claude Code and Codex apps:
+
+| Key | What it does |
+|---|---|
+| @ | Lists files and folders in the working folder. Choose one with the arrow keys and Enter |
+| Ctrl+Shift+M | Opens the permission menu |
+| Up arrow, in an empty conversation box | Brings back your last message. If an instruction hasn't been applied yet, it's taken back so you can edit it |
+| Esc, while the AIs work | Interrupts now. Changed files stay, and **Continue** repeats that step |
+| Ctrl+Enter, on a request | Allows the action once. It doesn't work for high-risk actions |
+| Esc, on a request | Leaves the request for later |
 
 ### Home page
 
 From top to bottom:
 
-1. The request box. Use **Add** to attach files or paste text. You can also drop files or paste a screenshot.
+1. The request box. Use **Add** to attach files or paste text. You can also drop files, paste a screenshot, or type @ to pick a file from the working folder. The permission menu is next to **Add**.
 2. **Try an example**, with sample requests.
 3. **Working folder**, where the AIs read and change files. **No folder** is fine when you only need text.
 4. **How to collaborate**, with four modes. CoAgree may choose one from your request. It shows **Chosen from your request** and a short reason. You can always change it.
@@ -257,7 +268,7 @@ The top shows the title, the status, the working folder, and each AI with its ro
 | **File changes** | Every file that was added, modified, or deleted, with a before-and-after comparison and restore |
 | **Review** | The review items with their results and evidence, and the issues the AIs raised |
 
-At the bottom is a text box. While the AIs work, it adds an instruction. After they finish, it asks for a further change.
+At the bottom is a text box. While the AIs work, it adds an instruction. After they finish, it asks for a further change. You can attach files, drop them, paste a screenshot, type @, and change permissions here. **Interrupt now** stops the current step.
 
 **Show overview** opens a panel with the request, working time, AI calls, and tokens.
 
@@ -564,7 +575,7 @@ If the reviewer says "passed" but a required check failed, the task isn't comple
 
 You don't need a discussion first.
 
-1. On the home page, select **Add**, then **Paste a plan or content to revise…**. You can also add a Markdown or text file and set it to **Plan or content to revise**.
+1. On the home page, paste the plan into the request box and select **Mark as content to revise**. You can also add a Markdown or text file and set it to **Plan or content to revise**.
 2. In the request box, say what to do with it, such as "Carry out this plan".
 3. Choose the Working folder, select **Pipeline**, then **Next** and **Start collaborating**.
 
@@ -587,7 +598,7 @@ Use [review items](#review-items). They work the same way in every mode. For cod
 
 ### Add an instruction while it runs
 
-Type in the box at the bottom and select **Send**. You don't have to pause. The instruction is applied between two steps. In Pipeline, a new instruction leads to an updated plan, and earlier approvals no longer count.
+Type in the box at the bottom and select **Send**. You don't have to pause. The instruction is applied between two steps. Until then it's listed above the box, where you can edit it or take it back. In Pipeline, a new instruction leads to an updated plan, and earlier approvals no longer count.
 
 ### See the progress
 
@@ -634,22 +645,35 @@ You can change the location for conversations without a folder in Settings › P
 
 ### Add files to a request
 
-- Select **Add**, then **Choose files…** or **Paste a plan or content to revise…**. You can also drop files or paste a screenshot.
+- Select **Add**, then **Choose files…**. You can also drop files or paste a screenshot.
+- Paste long prompts straight into the request box. If the text is a plan to keep word for word or an article to edit, select **Mark as content to revise** below the box. Otherwise leave it as it is.
+- You can also write the full path of a file or folder in the request. The AIs can read it without asking, even outside the Working folder.
+- The text of Word documents (`.docx`) that you attach or mention is given to both AIs. Pictures and comments aren't included.
 - You can add up to 50 files. A folder can't be added as a file. Choose it as the Working folder instead.
 - For Markdown, text, JSON, and YAML files, choose how to use each one: **For reference** or **Plan or content to revise**.
 
 ### Permissions
 
-The default is **Ask me when needed (recommended)**. The AIs can change files in the folder and run ordinary commands such as tests. They ask before actions such as deleting, publishing, or using the network.
+Choose before you start, under **Permissions**:
+
+| Choice | What happens |
+|---|---|
+| **Auto** (default) | The AIs read files on your PC without asking. While work is carried out, the automatic permissions built into Claude Code and Codex decide what needs to stop. CoAgree explains this once before you first use it |
+| **Ask when needed** | The AIs can read the Working folder and the places named in your request, change files in the folder, and run ordinary commands such as tests. They ask before reading other places and before actions such as deleting, publishing, or using the network |
+| **Skip prompts** | Almost everything runs without asking, including changes outside the Working folder and network use. You confirm it every time, and it applies to one conversation only |
+| **Custom** | You set each rule yourself |
+
+Plan only never changes files, so it only offers **Auto** and **Ask when needed**. Places that may hold sign-in data still ask first while the AIs plan and review. If an AI can't use **Auto** at the moment, CoAgree says so and that AI asks you when needed.
 
 When an approval card appears, it shows what the AI wants to run and what it may affect:
 
 - **Allow once** allows only this action.
-- **Allow for this conversation** also allows the same kind of request later in this conversation. It isn't offered for high-risk actions.
+- **Allow for this conversation** also allows the same kind of request later in this conversation, such as reading other files outside the Working folder. It isn't offered for high-risk actions.
 - **Deny** blocks it. The AI looks for another way or reports that it couldn't do it.
 
-To change the rules, choose **Custom** under **Permissions**:
+To set the rules yourself, choose **Custom** under **Permissions**:
 
+- **Let the AIs read files outside the working folder:** off by default in Custom, unless Auto was selected before.
 - **Allow ordinary commands:** turn it off to be asked before every command that runs while files may change.
 - **Let commands use the network:** off by default.
 - **Files the AIs may not read:** one file or folder per line. By default this covers `.env` files, common key and certificate files, and a folder named `secrets`.
@@ -1241,7 +1265,7 @@ Yes, if you keep it running in the background. CoAgree must keep running, and yo
 Yes. Installation, sign-in, approvals, and results are all in the app.
 
 **Can the AIs open Word or Excel files?**
-You can attach them, but CoAgree has no special support for them. How well they're read depends on Claude Code or Codex. Markdown and text files work best.
+Word, yes: CoAgree gives both AIs the text of `.docx` files that you attach or mention, without pictures or comments. Excel and PowerPoint have no special support, so export the parts you need as text or CSV.
 
 **Can I share a conversation with a colleague?**
 CoAgree has no sharing or team accounts. You can copy a result, or use **Export handoff…** to save a summary. Check it for private content first.

@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.2.0-beta.5 (December 30, 2026)
+
+Open Beta for Windows 11. macOS is currently in closed beta, with an open beta release planned soon.
+
+**Fewer interruptions**
+
+- Choose permissions before you start: **Auto** (default), **Ask when needed**, **Skip prompts**, or **Custom**. You can change them while a conversation is running.
+- Files and folders you name in your request can be read without asking, even outside the working folder. Places that may hold sign-in details still ask.
+- The text of Word documents (`.docx`) you attach or mention is available to both AIs. Pictures and comments in them aren't included.
+- Paste a long prompt straight into the request box. Mark it as content to revise only when you want it kept or edited as it is.
+
+**Works like the Claude Code and Codex apps**
+
+- Type **@** to pick a file from the working folder. In a conversation, you can also attach, drop, or paste files.
+- Press Up in an empty box to bring back your last message, Esc to interrupt, and Ctrl+/ to see every shortcut.
+- An instruction that hasn't been applied yet can be edited or taken back.
+
+**Fixes**
+
+- Interrupting or stopping while Codex was still connecting could leave the task stuck.
+- **Allow for this conversation** asked again for every file outside the working folder.
+- A conversation could start by reviewing pasted text because of an earlier choice. It now starts with creating unless you choose otherwise for that content.
+- The time spent waiting for your answer counted as working time.
+- Searches in the activity list didn't say where they looked.
+- Deleting a conversation showed an error when its result folder was already gone.
+
+**Known issues**
+
+- The installer isn't digitally signed, so Windows may show a warning.
+- With **Auto** or **Skip prompts**, Claude Code or Codex may change files outside the working folder.
+- When you update from 0.2.0-beta.2 or earlier, the app closes and reopens without showing installation progress. Later updates show it.
+
 ## 0.2.0-beta.4 (December 29, 2026)
 
 Open Beta for Windows 11. macOS is currently in closed beta, with an open beta release planned soon.
