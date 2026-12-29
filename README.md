@@ -25,7 +25,7 @@
     <th align="center">macOS · Closed Beta</th>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.3/CoAgree-Windows-v0.2.0-beta.3.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a></td>
+    <td align="center"><a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.4/CoAgree-Windows-v0.2.0-beta.4.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a></td>
     <td align="center"><a href="#platforms"><img src="images/download-macos.svg" height="52" alt="macOS: Coming Soon" /></a></td>
   </tr>
   <tr>
@@ -35,7 +35,7 @@
 </table>
 
 <p>
-  <a href="https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.3"><img src="images/badge-version.svg" height="20" alt="Open Beta 0.2.0-beta.3" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.4"><img src="images/badge-version.svg" height="20" alt="Open Beta 0.2.0-beta.4" /></a>
   <a href="#license"><img src="images/badge-free.svg" height="20" alt="Free to use" /></a>
 </p>
 
@@ -143,12 +143,12 @@ Not sure which one fits? CoAgree suggests one from your request and tells you wh
 
 ## Get started
 
-1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.3/CoAgree-Windows-v0.2.0-beta.3.zip)** and extract the ZIP.
+1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.4/CoAgree-Windows-v0.2.0-beta.4.zip)** and extract the ZIP.
 2. **Run `CoAgree-Setup.exe`** and follow the steps.
 3. **Open CoAgree.** It finds Claude Code and Codex on your PC and uses the sign-in you already have. If you don't have one yet, select **Install** or **Sign in** next to it. There is no CoAgree account.
 4. **Describe your first task.** Start with a copy of your files.
 
-The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.3).
+The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.4).
 
 **Want help?** The ZIP includes a [guide with pictures](docs/CoAgree-User-Guide-EN.pdf) in English and Traditional Chinese. You can also give [COAGREE_GUIDE.md](COAGREE_GUIDE.md) to an AI assistant that reads documents, and ask it anything about CoAgree.
 

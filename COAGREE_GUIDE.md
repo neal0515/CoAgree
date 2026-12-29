@@ -2,8 +2,8 @@
 
 **Let AI discuss, divide the work, and review the results.**
 
-- Applies to: CoAgree 0.2.0-beta.3, Windows Open Beta
-- Last updated: December 28, 2026
+- Applies to: CoAgree 0.2.0-beta.4, Windows Open Beta
+- Last updated: December 29, 2026
 - Made for: anyone who wants to read it, or upload it to an AI assistant and ask questions
 
 This single file covers everything you need to use CoAgree. It has no pictures and needs no other document.
@@ -105,7 +105,7 @@ There is no CoAgree account. If you're already signed in to Claude Code or Codex
 
 ### Download
 
-Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.3.zip` with five files:
+Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.4.zip` with five files:
 
 | File | What it is |
 |---|---|
@@ -155,8 +155,8 @@ Each one shows a status:
 | **Not signed in** | The program is there, but it isn't signed in on this PC. Signing in to the Claude or ChatGPT website doesn't count | Select **Sign in** |
 | **Incompatible version** | The program is too old or doesn't fit | Update it, then select **Check again** |
 | **Limit reached** | You've used up the allowance for now | Wait for the reset, or use the other AI |
-| **Offline** | The program is installed, but its service can't be reached | Check your connection |
-| **Could not check** | Something went wrong while checking | Select **Check again** |
+| **Offline** | The program is installed, but its service can't be reached | Check your connection. CoAgree checks again by itself and shows **Ready** once the service is back |
+| **Could not check** | Something went wrong while checking | Wait a moment. CoAgree checks again by itself. To check right away, select **Check again** |
 
 If one of them already shows **Ready**, go to step 3. Otherwise:
 

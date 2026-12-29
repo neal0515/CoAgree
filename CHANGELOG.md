@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.2.0-beta.4 (December 29, 2026)
+
+Open Beta for Windows 11. macOS is currently in closed beta, with an open beta release planned soon.
+
+**Fixes: a steadier connection to Claude Code and Codex**
+
+- On a slow connection, or when IPv6 didn't work, an AI could show as offline although it could be reached. Conversations could pause because of this.
+- After a short interruption, an AI could stay **Offline** or on **Could not check** until you selected **Check again**. CoAgree now checks again by itself, and also when your network returns, your PC wakes up, or you come back to the window.
+- If signing in took too long or ended with an error, the status could stay at **Not signed in** although the sign-in had worked.
+
+**Known issues**
+
+- The installer isn't digitally signed, so Windows may show a warning.
+- When you update from 0.2.0-beta.2 or earlier, the app closes and reopens without showing installation progress. Later updates show it.
+
 ## 0.2.0-beta.3 (December 28, 2026)
 
 Open Beta for Windows 11. macOS is currently in closed beta, with an open beta release planned soon.
