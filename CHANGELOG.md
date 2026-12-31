@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.2.0-beta.6 (December 31, 2026)
+
+Open Beta for Windows 11, and now for macOS 13 or later.
+
+**CoAgree for macOS**
+
+- The first public version for Macs with Apple silicon and Intel. It uses the same code and has the same features as the Windows version.
+- **It hasn't been tested on a real Mac.** It passes automated tests on virtual Macs with simulated AIs.
+- It isn't signed with a Developer ID or notarized by Apple, so macOS blocks it the first time. For updates, it opens the download page.
+
+**Nothing gets overwritten**
+
+- Every run is kept as its own version: V1, V2, and so on. Running a conversation again, with the same or different settings, no longer mixes with or replaces earlier discussions, reviews, and results.
+- Open **Run history** next to the title to read any version, compare two, continue from an earlier one, run it again, restore its files, or export it. Looking and comparing don't use your AI allowance.
+- Restoring leaves files alone that changed after that version, and tells you how many. It can't undo actions in other services.
+
+**AIs that know where they are**
+
+- Both AIs now know that they're working in CoAgree: their role, who else is involved, what they may change, and what happens next. Your project's `CLAUDE.md` and `AGENTS.md` aren't changed.
+- When an AI needs something only you can provide, the task stops and shows its question once. Reply, or let it continue with what it has.
+
+**Fixes**
+
+- An instruction sent just as a task was finishing could be left waiting and never used.
+- Closing CoAgree right after a task finished could skip saving part of its record.
+
+**Good to know**
+
+- Conversations from earlier versions become V1 and keep their files. Once you continue one in this version, 0.2.0-beta.5 and earlier can't open it anymore.
+- The installer isn't digitally signed, so Windows may show a warning.
+- With **Auto** or **Skip prompts**, Claude Code or Codex may change files outside the working folder.
+- When you update from 0.2.0-beta.2 or earlier, the app closes and reopens without showing installation progress. Later updates show it.
+
 ## 0.2.0-beta.5 (December 30, 2026)
 
 Open Beta for Windows 11. macOS is currently in closed beta, with an open beta release planned soon.

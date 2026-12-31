@@ -22,20 +22,20 @@
 <table>
   <tr>
     <th align="center">Windows · Open Beta</th>
-    <th align="center">macOS · Closed Beta</th>
+    <th align="center">macOS · Open Beta</th>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.5/CoAgree-Windows-v0.2.0-beta.5.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a></td>
-    <td align="center"><a href="#platforms"><img src="images/download-macos.svg" height="52" alt="macOS: Coming Soon" /></a></td>
+    <td align="center"><a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.6/CoAgree-Windows-v0.2.0-beta.6.zip"><img src="images/download.svg" height="52" alt="Download for Windows" /></a></td>
+    <td align="center"><a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.6/CoAgree-macOS-arm64.dmg"><img src="images/download-macos.svg" height="52" alt="Download for macOS, Apple silicon" /></a></td>
   </tr>
   <tr>
     <td align="center"><sub>Open to everyone. You don't need a GitHub account.</sub></td>
-    <td align="center"><sub>Not available for download yet.</sub></td>
+    <td align="center"><sub><b>Not tested on a real Mac.</b> <a href="#install-on-a-mac">Read this first</a> · <a href="https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.6/CoAgree-macOS-x64.dmg">Intel Mac</a></sub></td>
   </tr>
 </table>
 
 <p>
-  <a href="https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.5"><img src="images/badge-version.svg" height="20" alt="Open Beta 0.2.0-beta.5" /></a>
+  <a href="https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.6"><img src="images/badge-version.svg" height="20" alt="Open Beta 0.2.0-beta.6" /></a>
   <a href="#license"><img src="images/badge-free.svg" height="20" alt="Free to use" /></a>
 </p>
 
@@ -130,7 +130,7 @@ Not sure which one fits? CoAgree suggests one from your request and tells you wh
   </tr>
 </table>
 
-<sub>Real screens from CoAgree 0.2.0-beta.5 with made-up content. The AIs and models shown are examples, not recommendations.</sub>
+<sub>Real screens from CoAgree 0.2.0-beta.6 with made-up content. The AIs and models shown are examples, not recommendations.</sub>
 
 ### Also included
 
@@ -138,23 +138,41 @@ Not sure which one fits? CoAgree suggests one from your request and tells you wh
 - **Long tasks.** Work continues while there is progress. Set limits, pause at any time, and continue after a restart or a usage reset.
 - **Several conversations at once.** They queue when the limit you set is reached.
 - **Your own MCP servers and skills.** Off by default. You choose MCP servers one by one for each conversation.
+- **Every run is kept.** Run a task again and compare the versions. A new run never replaces an earlier discussion, review, or result.
 - **Changes you can check.** Compare every changed file, and restore most of them.
 - **Six languages, light and dark.** English, Traditional Chinese (繁體中文), Simplified Chinese (简体中文), Japanese (日本語), Korean (한국어), and Spanish (Español).
 
 ## Get started
 
-1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.5/CoAgree-Windows-v0.2.0-beta.5.zip)** and extract the ZIP.
+On a Mac, see [Install on a Mac](#install-on-a-mac). On Windows:
+
+1. **[Download CoAgree for Windows](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.6/CoAgree-Windows-v0.2.0-beta.6.zip)** and extract the ZIP.
 2. **Run `CoAgree-Setup.exe`** and follow the steps.
 3. **Open CoAgree.** It finds Claude Code and Codex on your PC and uses the sign-in you already have. If you don't have one yet, select **Install** or **Sign in** next to it. There is no CoAgree account.
 4. **Describe your first task.** Start with a copy of your files.
 
-The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.5).
+The installer isn't digitally signed yet, so Windows may show a warning. Continue only if you downloaded it from this page. You can compare its SHA-256 with `SHA256SUMS.txt` in the [release](https://github.com/neal0515/CoAgree/releases/tag/v0.2.0-beta.6).
 
 **Want help?** The ZIP includes a [guide with pictures](docs/CoAgree-User-Guide-EN.pdf) in English and Traditional Chinese. You can also give [COAGREE_GUIDE.md](COAGREE_GUIDE.md) to an AI assistant that reads documents, and ask it anything about CoAgree.
 
+### Install on a Mac
+
+> [!WARNING]
+> **The macOS version hasn't been tested on a real Mac.** It passes automated tests on virtual Macs with Apple silicon and Intel, using simulated AIs. Expect problems, and start with a copy of your files.
+
+1. **Download** the file for your Mac: [Apple silicon](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.6/CoAgree-macOS-arm64.dmg) (M1 or later) or [Intel](https://github.com/neal0515/CoAgree/releases/download/v0.2.0-beta.6/CoAgree-macOS-x64.dmg). To check which one you have, select Apple menu › About This Mac.
+2. **Open the file** and drag CoAgree to **Applications**.
+3. **Open CoAgree** from Applications. It uses the Claude Code or Codex sign-in you already have.
+
+macOS blocks the app the first time, because it isn't signed with an Apple Developer ID or notarized by Apple. Apple hasn't checked it for malicious software. If you downloaded it from this page and decide to trust it, follow [Apple's instructions](https://support.apple.com/guide/mac-help/mh40616/mac). If you aren't sure, wait for a notarized version. Never turn off your Mac's security features for CoAgree.
+
+- **Updates:** CoAgree tells you about new versions and opens the download page. Replace the old app with the new one.
+- **Your data:** `~/Library/Application Support/CoAgree`, and `.coagree` in each working folder. Moving the app to the Trash keeps it.
+- **License and terms:** by using the app you accept the [license](LICENSE), the same as on Windows. There is no installer that shows it to you. The [terms](legal/terms.md), [privacy](legal/privacy.md), and [good to know](legal/notice.md) pages were written for the Windows version, so details such as folders and removal are different on a Mac.
+
 ### What you need
 
-- A 64-bit (x64) PC with Windows 11
+- A 64-bit (x64) PC with Windows 11, or a Mac with macOS 13 or later
 - Claude Code, Codex, or both, with an account that can use them: a paid Claude plan or an API account for Claude Code, or a ChatGPT account that can use Codex. One is enough
 - An internet connection while the AIs are working
 
@@ -165,16 +183,16 @@ The installer isn't digitally signed yet, so Windows may show a warning. Continu
 | Platform | Status |
 |---|---|
 | Windows 11 (64-bit) | **Open Beta.** Free to download for everyone. A beta can still have bugs |
-| macOS | **Closed Beta.** macOS is currently in closed beta, with an open beta release planned soon |
+| macOS 13 or later (Apple silicon and Intel) | **Open Beta, not tested on a real Mac.** Free to download for everyone. Not signed with a Developer ID or notarized |
 
-The macOS version uses the same code and features as the Windows version. Testing on real Macs, code signing, and notarization aren't finished, so there is no public download yet.
+Both versions use the same code and have the same features. Only things that belong to the system differ, such as ⌘ instead of Ctrl.
 
 ## Updates
 
 Already using CoAgree? You don't need to download it again.
 
 1. Go to **Settings › Updates and about** and select **Check for updates**.
-2. Read what's new, then select **Update and restart**.
+2. Read what's new, then select **Update and restart**. On a Mac, select **Open download page** instead.
 
 Your conversations, projects, and settings are kept. CoAgree looks for new versions at startup and every 6 hours, and you can turn that off. Nothing is downloaded or installed until you choose it. If an update doesn't work, download the new version here and install it over the old one.
 
@@ -191,6 +209,7 @@ Your conversations, projects, and settings are kept. CoAgree looks for new versi
 <summary><b>What hasn't been tested yet</b></summary>
 <br />
 
+- The macOS version on a real Mac, including its first start, real AI tasks, notifications, and sleep
 - Installation on a clean Windows 11 PC at home or at work, and other versions of Windows
 - The Simplified Chinese, Japanese, Korean, and Spanish texts are complete, but native speakers haven't reviewed them
 - Suggestions made without an AI only understand Chinese and English
@@ -205,7 +224,7 @@ Read the full [privacy information](legal/privacy.md), [terms of use](legal/term
 
 | | Status |
 |---|---|
-| **CoAgree for macOS** | Closed Beta. Open Beta planned soon |
+| **CoAgree for macOS** | Open Beta. Tests on real Macs, signing, and notarization are still to come |
 | **Gemini CLI** as a third AI provider | Planned |
 | **More AI providers and ways to work together** | Planned, step by step |
 

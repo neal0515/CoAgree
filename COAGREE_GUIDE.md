@@ -2,8 +2,8 @@
 
 **Let AI discuss, divide the work, and review the results.**
 
-- Applies to: CoAgree 0.2.0-beta.5, Windows Open Beta
-- Last updated: December 29, 2026
+- Applies to: CoAgree 0.2.0-beta.6, Windows Open Beta
+- Last updated: December 31, 2026
 - Made for: anyone who wants to read it, or upload it to an AI assistant and ask questions
 
 This single file covers everything you need to use CoAgree. It has no pictures and needs no other document.
@@ -64,6 +64,7 @@ There is no CoAgree account. If you're already signed in to Claude Code or Codex
 |---|---|
 | You paste an answer from one AI into another to check it, then paste the changes back | The AI roles work in one conversation with the same request and files |
 | The work is finished when the AI says so | Required review items must pass before the task is complete |
+| Asking again replaces what you had | Every run is kept as its own version. You can read, compare, or continue from any of them |
 | You can't tell what changed in your files | Every change is listed and can be compared. Most can be restored |
 | You keep asking for the next step | Work continues while there is progress, and stops when you're needed |
 
@@ -87,7 +88,7 @@ There is no CoAgree account. If you're already signed in to Claude Code or Codex
 | Item | Requirement |
 |---|---|
 | Windows | Windows 11, 64-bit (x64). Other versions of Windows and ARM-based PCs haven't been tested. |
-| macOS | Not available for download yet. macOS is currently in closed beta, with an open beta release planned soon. |
+| macOS | macOS 13 or later, Apple silicon or Intel. Open Beta. It hasn't been tested on a real Mac. See [Install on a Mac](#install-on-a-mac). |
 | Internet | Needed while the AIs are working, and to sign in to Claude Code or Codex if you haven't yet |
 | Administrator rights | Not needed to install CoAgree. Windows may ask for permission when Claude Code or Codex is installed. |
 | AI account | At least one: a Claude account that can use Claude Code, or a ChatGPT account that can use Codex |
@@ -105,7 +106,7 @@ There is no CoAgree account. If you're already signed in to Claude Code or Codex
 
 ### Download
 
-Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.5.zip` with five files:
+Download CoAgree from its official page on GitHub: `github.com/neal0515/CoAgree`. You don't need a GitHub account. It's a ZIP file named `CoAgree-Windows-v0.2.0-beta.6.zip` with five files:
 
 | File | What it is |
 |---|---|
@@ -126,6 +127,29 @@ To share CoAgree, send the link to the official page instead of uploading the fi
 5. If you agree, select the checkbox. You can't install without it. If you don't agree, select **Cancel**, and nothing is installed.
 6. Select **Install** and wait until it's done.
 7. Select **Finish**. CoAgree opens if **Open CoAgree** is selected.
+
+### Install on a Mac
+
+This guide describes the Windows version. The macOS version uses the same code and has the same features, but it hasn't been tested on a real Mac. It only passed automated tests on virtual Macs with simulated AIs. Start with a copy of your files.
+
+1. Download the file for your Mac from the official page: `CoAgree-macOS-arm64.dmg` for Apple silicon (M1 or later), or `CoAgree-macOS-x64.dmg` for Intel. Apple menu › About This Mac shows which one you have.
+2. Open the file and drag CoAgree to the Applications folder.
+3. Open CoAgree from Applications.
+
+macOS blocks the app the first time, because it isn't signed with an Apple Developer ID or notarized. Apple hasn't checked it for malicious software, and warns that opening such apps can be risky. If you downloaded it from the official page and decide to trust it, follow Apple's own instructions. The official CoAgree page links to them, and they're in the Mac User Guide under "Open a Mac app from an unknown developer". If you aren't sure, wait for a notarized version. Never turn off your Mac's security features.
+
+What is different on a Mac:
+
+| Item | On a Mac |
+|---|---|
+| Shortcuts | ⌘ instead of Ctrl |
+| Installing Claude Code or Codex | Uses Homebrew instead of winget. Without Homebrew, the official install guide opens |
+| Updates | CoAgree tells you about a new version and opens the download page when you select **Open download page**. Replace the old app with the new one |
+| Settings and conversations without a folder | `~/Library/Application Support/CoAgree` |
+| Remove | Move CoAgree from Applications to the Trash. Your data stays until you delete the folder above |
+| Closing the window | CoAgree stays in the Dock. Quit with ⌘Q |
+| License | There is no installer that shows it. It's on the official page and inside the app package |
+| Command sandbox of Claude Code | macOS has one, but it's off by default. CoAgree doesn't turn it on |
 
 ### If Windows shows a warning
 
@@ -259,7 +283,7 @@ This page appears before a task starts. You can leave everything as it is and se
 
 ### Conversation page
 
-The top shows the title, the status, the working folder, and each AI with its role. Depending on the state, you'll see **Pause**, **Stop**, or **Continue**. The menu with three dots has **Export handoff…** and **Export JSON record**.
+The top shows the title, the version (such as V1), the status, the working folder, and each AI with its role. Select the version to open **Run history**. See [Versions and run history](#versions-and-run-history). Depending on the state, you'll see **Pause**, **Stop**, or **Continue**. The menu with three dots has **Export handoff…** and **Export JSON record**.
 
 | Tab | What you find there |
 |---|---|
@@ -521,6 +545,7 @@ If a review doesn't pass, the task isn't over. The work goes back for fixes and 
 | **Your confirmation is needed** | The AIs can't check something themselves, such as conditions on site | Open **Review and confirm**. Mark each item as passed or failed. |
 | **Only minor comments remain** | Nothing left has to be fixed | Select **Accept and finish** or **Keep discussing** |
 | **Round limit reached without consensus** | You set a round limit, and it was reached | Continue, or finish with open items |
+| **The AI needs information from you** | Something is missing that only you can provide. It asks once instead of guessing | Read the question, type **Your reply**, and select **Send and continue**. Or select **Continue without replying**. |
 | An approval card with **Allow once** and **Deny** | An AI wants to do something that needs your permission | Read what it does. If you don't understand it, select **Deny**. |
 
 ### Review items
@@ -694,11 +719,11 @@ The content of sensitive files isn't shown. Very large or binary files can't be 
 
 1. If the task is still running, select **Pause** first.
 2. In **File changes**, select **Restore** for one file or **Restore all**.
-3. Confirm. The files return to how they were before the AI first changed files in this conversation. Follow-up requests don't move that point.
+3. Confirm. The files return to how they were before the AI first changed files in this version. Each follow-up request starts a new version with its own starting point. To go back further, use an earlier version in [Run history](#versions-and-run-history).
 
 What you should know:
 
-- **Your own edits can be lost.** Restoring may also undo files you changed or added while the AIs were working, or before your next follow-up.
+- **Your own edits can be lost.** Restoring may also undo files you changed or added while the AIs were working.
 - Files the AI added are deleted directly. They don't go to the Recycle Bin.
 - A renamed file counts as one deleted file and one added file. Restore both.
 - After restoring, you can't go back to how the files were just before.
@@ -750,9 +775,37 @@ There's no separate Cancel button for a running task. Use **Stop**. To undo file
 
 ### Add instructions
 
-While the AIs work, type in the box at the bottom and select **Send**. The instruction applies at the next safe point. After the task is finished, use the same box to ask for a further change. The conversation continues with the same files and history.
+While the AIs work, type in the box at the bottom and select **Send**. The instruction applies at the next safe point. After the task is finished, use the same box to ask for a further change. The conversation continues with the same files and history, as a new version. The earlier one is kept.
 
 After Plan only, select **Execute this plan** to have the plan carried out. Choose **Same two AIs** or **Pipeline**. CoAgree shows what will happen before it starts.
+
+### Versions and run history
+
+Each time you run a conversation, CoAgree keeps it as its own version: V1, V2, and so on. A finished version isn't changed or replaced by a later one. It keeps its own discussion, plan, reviews, results, and file changes.
+
+| Starts a new version | Stays in the same version |
+|---|---|
+| A new request after the task is finished | **Pause** and **Continue**, or restarting CoAgree |
+| **Execute this plan** | Trying again after a connection problem |
+| **Run again**, with the same or different settings | Fixes after a review |
+| **Continue from here** in an earlier version | An instruction you add before the task is finished |
+
+To open **Run history**, select the version next to the title, such as V2. Choose a version on the left to read it. The menu with three dots has more:
+
+- **Run again** uses the same request and settings. **Change settings and run again…** lets you change them first, such as the models. Both use your AI allowance.
+- **Compare with another version** shows the differences in settings, documents, and files.
+- **Restore files from this version…** puts the files that this version changed back to how they were when it finished. Files you changed yourself aren't overwritten.
+- **Export Markdown…** saves the version as one file.
+
+**Continue from here** is on earlier finished versions. It starts a new version from that plan and result. All other versions stay.
+
+What you should know:
+
+- Reading, comparing, and exporting happen on your PC. They work offline and don't use your AI allowance.
+- While a conversation is running, you can read and compare versions. Pause it before you run again or restore.
+- The versions share one working folder. The folder holds the files as the latest work left them. CoAgree keeps a copy of what each version changed, except files that are too large or excluded.
+- Conversations from before 0.2.0-beta.6 appear as V1, marked **Record from before the update**. Details that weren't recorded then show as none or unknown.
+- After you continue a conversation in this version, 0.2.0-beta.5 and earlier can't open it anymore.
 
 ### Close the window or restart
 
@@ -765,6 +818,7 @@ When you close the window while a task runs, CoAgree asks what to do. You can ke
 
 - Look under **Recent**, or filter by project.
 - Press Ctrl+K and type a word from the conversation.
+- For an earlier run of the same conversation, open **Run history**.
 - History, results, and settings also work offline.
 
 ### Delete and recover
@@ -1194,6 +1248,7 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 - Four modes: Plan only, Do it now, Consensus, and Pipeline
 - Claude Code and Codex, together or two models from one company
 - Review items, templates, file comparison, and restore
+- Run history: every run is kept, and you can compare, restore, export, or continue from any version
 - Several tasks at the same time, with a queue
 - Usage display, limits, and optional continuation after a reset
 - Six interface languages, light and dark themes, and simulation mode
@@ -1203,6 +1258,8 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 - The installer isn't digitally signed, so Windows may show a warning.
 - Updating inside the app has been tested with a public release on only one Windows 11 PC.
 - Claude Code has no command sandbox on native Windows.
+- Only one AI changes files at a time. The versions of a conversation share one working folder.
+- Conversations that you continue in 0.2.0-beta.6 or later can't be opened in 0.2.0-beta.5 or earlier.
 - Restore isn't a backup. Some changes can't be restored, and restoring may also undo your own changes.
 - Neither Claude Code nor Codex can pause in the middle of a reply. **Pause** waits for the current step.
 - Choosing a mode automatically only understands Chinese and English.
@@ -1211,6 +1268,7 @@ Data that was already sent to Anthropic or OpenAI is handled under their policie
 
 ### Not tested
 
+- The macOS version on a real Mac, including real AI tasks
 - Installing on a clean Windows 11 PC without any developer tools
 - Windows 10 and other Windows versions, and ARM-based PCs
 - Windows high contrast themes and screen readers
@@ -1223,8 +1281,7 @@ These aren't in the app. Plans can change, and there are no dates.
 
 | Item | Status |
 |---|---|
-| CoAgree for Windows | Open Beta. This is the only platform available for download now. |
-| CoAgree for macOS | Closed Beta. An open beta release is planned soon. |
+| Tests on real Macs, signing, and notarization for macOS | Planned. The macOS Open Beta is available without them. |
 | Gemini CLI as another AI provider | Planned. It can't be selected in this version. |
 | More AI providers | Planned |
 
@@ -1258,6 +1315,9 @@ See [Which mode should I choose?](#which-mode-should-i-choose) If in doubt, star
 **Why is it slower than asking one AI?**
 Two roles read, work, and review, and fixes are checked again. This takes more time and allowance.
 
+**If I run a task again, do I lose the first result?**
+No. Each run is its own version. Open **Run history** to read, compare, or restore the earlier one. The files in your folder do change as the AIs work.
+
 **Can I close the window?**
 Yes, if you keep it running in the background. CoAgree must keep running, and your PC must stay awake.
 
@@ -1271,7 +1331,7 @@ Word, yes: CoAgree gives both AIs the text of `.docx` files that you attach or m
 CoAgree has no sharing or team accounts. You can copy a result, or use **Export handoff…** to save a summary. Check it for private content first.
 
 **Does CoAgree work on a phone?**
-No. It's a Windows app.
+No. It's an app for Windows and macOS.
 
 **Is CoAgree made by Anthropic or OpenAI?**
 No. It's an independent project by Neal Wang and isn't affiliated with or endorsed by either company.
@@ -1330,6 +1390,7 @@ CoAgree has the same features in every language. This table helps you find a lab
 | Edit plan | 修改計畫 | 修改计划 | 計画を編集 | 계획 편집 | Editar plan |
 | Send back | 退回 | 退回 | 差し戻す | 돌려보내기 | Devolver |
 | Restore all | 全部還原 | 全部还原 | すべて元に戻す | 모두 되돌리기 | Restaurar todo |
+| Run history | 執行歷史 | 执行历史 | 実行履歴 | 실행 기록 | Historial de ejecuciones |
 | Both agents agree | 雙方已達成共識 | 双方已达成共识 | 両者が合意しました | 두 AI가 합의했습니다 | Las dos IA están de acuerdo |
 | Agreed with reservations | 已達成有條件共識 | 已达成有条件的共识 | 条件付きで合意しました | 조건부로 합의했습니다 | Acuerdo con reservas |
 | Review passed | 審查通過 | 审查通过 | レビュー合格 | 검토 통과 | Revisión superada |
